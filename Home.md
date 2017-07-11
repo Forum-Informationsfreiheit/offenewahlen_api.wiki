@@ -3,17 +3,22 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 ## Daten importieren
 Lead: Stefan
 
-Runterladen der BMI Daten (XML) via Web-Request und in die postgreSQL Datenbank speichern (Datenformat angelehnt an API).
+Runterladen der Ergebnisse ab 17h vom BMI. Daten (XML) via Web-Request und in die postgreSQL Datenbank speichern (Datenformat in DB wird angelehnt an [API](https://github.com/OKFNat/offenewahlen-api)). Beachten: Die Daten zu einem Wahlsprengel können aktualisiert werden, es sind also mehrere Eintragungen zu ein und der selben spatial_id möglich. Bei DB-Design bedenken!
 
-Es braucht auch ein Backend, mit dem manuell die Daten gefetcht werden können. Weiters ist ein Scheduled Process nötig, wann versucht werden soll von der BMI API die Daten runter zu laden.
+## Backend
+Es braucht auch ein Backend, mit dem manuel die Daten gefetcht werden können (Button). Weiters ist ein pre-scheduled Process nötig, wann versucht werden soll von der BMI-API die Daten runter zu laden.
 
 ## Daten aufbereiten
 Lead: Stefan / Chris
 
-Daten der postgreSQL Datenbank für das Dashboard aufbereiten (JSON).
+Daten der postgreSQL Datenbank für das Dashboard aufbereiten (JSON). Ist von den Visualisierungen abhängig, somit der letzte Schritt.
 
 ## Daten visualisieren (Dashboard)
 Lead: Chris
+
+Es soll ein übersichtliches Dashboard geliefert werden, dass eine konsistente Geschichte erzählt.
+
+Die Seite muss mobile-friendly sein und gut aussehen (mindestens aha-Effekt).
 
 Anstatt die zigste Check-Box hinzuzufügen, eher Zeit in Infografiken investieren. Designer hier miteinbinden, um eine gute Geschichte zu erzählen.
 
