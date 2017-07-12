@@ -5,13 +5,25 @@ Lead: Stefan
 
 Runterladen der Ergebnisse ab 17h vom BMI. Daten (XML) via Web-Request und in die postgreSQL Datenbank speichern (Datenformat in DB wird angelehnt an [API](https://github.com/OKFNat/offenewahlen-api)). Beachten: Die Daten zu einem Wahlsprengel können aktualisiert werden, es sind also mehrere Eintragungen zu ein und der selben spatial_id möglich. Bei DB-Design bedenken!
 
-## Backend
-Es braucht auch ein Backend, mit dem manuel die Daten gefetcht werden können (Button). Weiters ist ein pre-scheduled Process nötig, wann versucht werden soll von der BMI-API die Daten runter zu laden.
+**Backend**
+
+Es braucht auch ein Backend, mit dem manuel die Daten runtergeladen und in die DB importiert werden können (via Button). Ob mit Anmeldung, über nur intern bekannte URL oder anderer Lösung muss geklärt werden. Weiters ist ein pre-scheduled Process nötig, wann versucht werden soll von der BMI-API die Daten runter zu laden.
+
+**Anforderungen**
+- Download der XML Datei aus dem Web
+  - pre-scheduled: mittels Cron-Job, CSV-Datei oder hardcoded
+  - via manuellen Aufruf (via Login in Backend, oder via Frontend URL Call)
+- Konvertierung der Daten aus der XML Datei in die vorgebebene Datenstruktur der postgreSQL-Datenbank
+- Datenbank Modell für die Wahldaten
+
+**Technische Umsetzung**
+
+Aktuell denken wir darüber nach eine Flask-App auf Heroku aufzusetzen. Django ist auch eine Überlegung.
 
 ## Daten aufbereiten
 Lead: Stefan / Chris
 
-Daten der postgreSQL Datenbank für das Dashboard aufbereiten (JSON). Ist von den Visualisierungen abhängig, somit der letzte Schritt.
+Daten der postgreSQL Datenbank für das Dashboard aufbereiten (JSON) und ausliefern. Ist von den Visualisierungen abhängig, somit der letzte Schritt.
 
 ## Daten visualisieren (Dashboard)
 Lead: Chris
@@ -29,6 +41,25 @@ Einfaches Teilen der einzelnen Grafiken alleine und der Website. Sollte in Tweet
 Embedding von Karten etc. schauen, ob das einfach geht.
 
 Gute Geschichte erzählen. Dazu Wahl-ExpertIn und DesignerIn einbinden in der Entwicklung.
+
+**Anforderungen**
+
+- mobile friendly, responsive
+- piwik integriert
+- konsistente und gut kommunizierte Story
+- Basis-Visualsierungen
+  - Karte zu Auszählungs-Stand
+  - Karte zu aktuellem Ergebnis
+  - Balkendiagramm zu aktuellem Ergebnis
+  - Mandate
+- einfaches Teilen der Seite
+- einfaches Teilen der Inhalte (Grafiken, eventuell Daten)
+
+**Technische Umsetzung**
+- HTML5 + JavaScript
+  - d3.js für die Visualisierungen
+  - bootstrap js für responsive layout
+- an OW-AT Desig angelehnte grafische Elemente (Buttons, Menü, Infografiken, etc.)
 
 ### aktuelle, relevante Themen
 - Land-Stadt-Disparität
