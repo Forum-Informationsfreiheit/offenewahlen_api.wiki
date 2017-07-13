@@ -111,6 +111,8 @@ Orte mit großer Abweichung von der Prognose
 ## Launch
 Überlegen, wie der Launch ablaufen soll. Es den Usern einfach ermöglichen, die Inhalte zu teilen.
 
+Es braucht eine Launch Funktion, damit über die URL am Wahltag keine falschen Visualisierungen online sind.
+
 
 
 
