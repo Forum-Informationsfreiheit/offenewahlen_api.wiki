@@ -114,9 +114,18 @@ Orte mit großer Abweichung von der Prognose
 Es braucht eine Launch Funktion, damit über die URL am Wahltag keine falschen Visualisierungen online sind.
 
 
+## allererste Entwürfe und Anmerkungen
+Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http://drawingdata.net/offwahlen_basics2017_test/)
+
+#### Weitere Elemente, die vorhanden sind und verwendbar wären:
+- Hextiles zu Bezirken (verzerrt nach Wahlberechtigten): ![hextiles bezirke](http://www.drawingdata.net/offwahlen_basics2017_test/hextiles_bezirke.png)
+- verzerrte Gemeinden: ![gemeinden](http://www.drawingdata.net/offwahlen_basics2017_test/gemeinden.png)
+- Parlaments-Ansicht: ![parlament](http://www.drawingdata.net/offwahlen_basics2017_test/parlament.png)
+- Scatterplot in dieser Form: [Scatterplot](http://drawingdata.net/scattermap/)
 
 
-
-
-
+### Noch zu überlegen:
+- alle Grafiken müssen mit unvollständigen Daten funktionieren (Achtung auch auf Wahlkarten, v.a. bei Vergleichen)
+- die BMI-Daten werden am Sonntag klar von den Hochrechnungen abweichen (da nur running total) - sollte man erklären bzw. ausweisen
+- Die Mandate können ohne Bezirksergebnisse (und damit ohne Wahlkarten) nicht korrekt berechnet werden - trotzdem darstellen? Gerade die Parlamentssicht ist nicht trivial, da die Leute "richtig" gesetzt werden müssten
 
