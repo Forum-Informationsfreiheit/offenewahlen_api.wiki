@@ -108,13 +108,7 @@ Orte mit großer Abweichung von der Prognose
 - Karte Korrelation zw. Wahlbeteiligung und Parteien
 - Fraud Detection Ergebnis
 
-## Launch
-Überlegen, wie der Launch ablaufen soll. Es den Usern einfach ermöglichen, die Inhalte zu teilen.
-
-Es braucht eine Launch Funktion, damit über die URL am Wahltag keine falschen Visualisierungen online sind.
-
-
-## allererste Entwürfe und Anmerkungen
+### allererste Entwürfe und Anmerkungen
 Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http://drawingdata.net/offwahlen_basics2017_test/)
 
 #### Weitere Elemente, die vorhanden sind und verwendbar wären:
@@ -123,6 +117,12 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
 - Parlaments-Ansicht: ![parlament](http://www.drawingdata.net/offwahlen_basics2017_test/parlament.png)
 - Scatterplot in dieser Form: [Scatterplot](http://drawingdata.net/scattermap/)
 
+## Launch
+Überlegen, wie der Launch ablaufen soll. Es den Usern einfach ermöglichen, die Inhalte zu teilen.
+
+Es braucht eine Launch Funktion, damit über die URL am Wahltag keine falschen Visualisierungen online sind.
+
+Bei Team und UnterstützerInnen bedanken.
 
 ### Noch zu überlegen:
 - alle Grafiken müssen mit unvollständigen Daten funktionieren (Achtung auch auf Wahlkarten, v.a. bei Vergleichen)
