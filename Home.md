@@ -5,6 +5,13 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 - GitHub Issues
 - GitHub Wiki
 
+## Deployment
+
+- Releases planen und durchführen
+- Pull Requests managen
+- Milestones einverlangen von den Teil-Aktivitäten
+- issues managen
+
 ## Daten importieren
 Lead: Stefan
 
