@@ -1,5 +1,10 @@
 Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
 
+## Kommunikation
+- Slack Channel
+- GitHub Issues
+- GitHub Wiki
+
 ## Daten importieren
 Lead: Stefan
 
