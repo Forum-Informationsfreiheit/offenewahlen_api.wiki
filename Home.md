@@ -124,6 +124,11 @@ Es braucht eine Launch Funktion, damit über die URL am Wahltag keine falschen V
 
 Bei Team und UnterstützerInnen bedanken.
 
+Eine wichtige Frage, die man sich dazu stellen sollte: Was könnte am Wahlabend alles passieren?
+- Twitter Storm
+- Ergebnisse werden nicht akzeptiert: Verschwörungs-Theorien
+- Einflussnahme von Aussen: z. B. Russland
+
 ### Noch zu überlegen:
 - alle Grafiken müssen mit unvollständigen Daten funktionieren (Achtung auch auf Wahlkarten, v.a. bei Vergleichen)
 - die BMI-Daten werden am Sonntag klar von den Hochrechnungen abweichen (da nur running total) - sollte man erklären bzw. ausweisen
