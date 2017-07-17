@@ -6,6 +6,8 @@ Es braucht eine Launch Funktion, damit über die URL am Wahltag keine falschen V
 
 Bei Team und UnterstützerInnen bedanken.
 
+Es muss einen Check geben, ob der Import korrekt abgelaufen ist (manuell) und dann ein offizieller Post (twitter, facebook) raus gehen, dass alles gepasst hat und die visualisierungen stimmen.
+
 Eine wichtige Frage, die man sich dazu stellen sollte: Was könnte am Wahlabend alles passieren?
 - Twitter Storm
 - Ergebnisse werden nicht akzeptiert: Verschwörungs-Theorien
