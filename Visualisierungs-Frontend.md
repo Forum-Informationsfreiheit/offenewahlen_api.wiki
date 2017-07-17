@@ -97,6 +97,7 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
 - die geschichte muss einfach zu verstehen sein und sich selbst erzählen.
 - LESS
 - Optional: Mehrsprachigkeit -> Minderheitensprachen (Serbisch, Türkisch, Slowenisch, Kroatisch,...) und Englisch, crowdsourcen der übersetzungen
+- stats view: eigene seite für das projekt team, um anhand von plots und metriken die korrektheit der importieren daten checken zu können. scatter plot, sum-checks, etc.
 
 ## Umsetzung
 
