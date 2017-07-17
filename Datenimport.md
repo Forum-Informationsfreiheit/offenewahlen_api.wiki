@@ -16,4 +16,7 @@ Es braucht auch ein Backend, mit dem manuel die Daten runtergeladen und in die D
 
 Aktuell denken wir darüber nach eine Flask-App auf Heroku aufzusetzen. Django ist auch eine Überlegung.
 
+- Heuristiken für Korrektheit und Komplettheit
+- Calls und Scheduling von Datendownload soll in App gemacht werden.
+
 ## Evaluierung
