@@ -9,7 +9,13 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 - [Dokumentation](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Dokumentation)
 
 **Kommunikation + PM**
-- GitHub Wiki
-- GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues)
-- Slack Channel
+- GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
+- GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
+- Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest.
 
+**Mitmachen**
+- [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) schliessen
+- bei den Visualisierungen helfen: eine Visualisierung übernehmen, Grafische Elemente gestalten, Design und Layout mithelfen, etc.
+- beim Ausarbeiten der Story helfen
+- beim Programmieren der Django-App helfen
+- bei der Doku helfen
