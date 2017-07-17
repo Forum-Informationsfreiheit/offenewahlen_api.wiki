@@ -5,6 +5,8 @@
 - Doku zum Repository: Mitmachen, Projekt, 
 - Nennen der relevanten Ressourcen
 - Kommentieren des Codes: Funktionen, Code-Abschnitte
+- Wiki als Wissensammlung: Design, Ressourcen, Projekt-Management,
+- Issues für Tasks nutzen
 
 ## Umsetzung
 
