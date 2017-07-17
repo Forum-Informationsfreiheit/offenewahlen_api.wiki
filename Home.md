@@ -13,7 +13,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 - Anwendung der Fernerkundung (GIS und Fernerkundung im Landesdienst)
 - Doku aktualisieren, dann Leute einbinden (Designer, Peter Grassberger, etc.)
 
-## Kommunikation
+## Kommunikation + PM
 - Slack Channel
 - GitHub Issues
 - GitHub Wiki
