@@ -89,7 +89,8 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
   - Mandate
 - einfaches Teilen der Seite
 - einfaches Teilen der Inhalte (Grafiken, eventuell Daten)
-
+- wow effekt
+- die geschichte muss einfach zu verstehen sein und sich selbst erzählen.
 
 ## Umsetzung
 
