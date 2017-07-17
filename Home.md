@@ -1,5 +1,18 @@
 Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
 
+**Technische Umsetzung**
+- Heuristiken für Korrektheit und Komplettheit
+- Frontend: vue.js oder jquery. Ajax zu datenupdates.
+- Suche am Frontend: 
+- Gemeinde-Ergebnisse schnell anzeigen, Bezirke auch
+- Vergleichen: Gemeinden, Bezirke, Länder, 
+- Optional: Load Test machen: Dauer für App
+- Calls und Scheduling von Datendownload soll in App gemacht werden.
+- JavaScript: Libraries via CDN holen.
+- Testing: XML 2 Postgres, Postgres 2 JSON, visualler Test
+- Anwendung der Fernerkundung (GIS und Fernerkundung im Landesdienst)
+- Doku aktualisieren, dann Leute einbinden (Designer, Peter Grassberger, etc.)
+
 ## Kommunikation
 - Slack Channel
 - GitHub Issues
