@@ -1,5 +1,5 @@
 
-Lead: Chris
+Lead: Stefan
 
 Es soll ein übersichtliches Dashboard geliefert werden, dass eine konsistente Geschichte erzählt.
 
@@ -23,8 +23,10 @@ Gute Geschichte erzählen. Dazu Wahl-ExpertIn und DesignerIn einbinden in der En
 - Abwanderung SPÖ 2 FPÖ
 - Rolle Verschwörungstheorien und Fake-News
 - Medien (/Social Media) Beeinflussung: Twitter Bots
+- Minderheiten: aufbereiten der Wahlergebnis speziell mit Minderheiten bzw. Fremdsprachige als Zielgruppe
 
 ### Daten zum Verknüpfen
+
 - Wikipedia
 - Wikidata ([GitHub Repo Offene Wahlen - Wikidata](https://github.com/OKFNat/offenewahlen-wikidata))
 - Sozio-ökonomische Daten (Open Data): Statistik Austria?, data.gv.at
@@ -32,6 +34,7 @@ Gute Geschichte erzählen. Dazu Wahl-ExpertIn und DesignerIn einbinden in der En
 - Twitter-Collection: Bitte zu sammelnde Hashtags hier rein: [#nrw17, #wahl17]
 
 ### Mögliche Visualisierungen
+
 #### Karte zu Auszählungsgrad
 
 #### Karte Stimmen
@@ -66,6 +69,7 @@ Orte mit großer Abweichung von der Prognose
 Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http://drawingdata.net/offwahlen_basics2017_test/)
 
 #### Weitere Elemente, die vorhanden sind und verwendbar wären:
+
 - Hextiles zu Bezirken (verzerrt nach Wahlberechtigten): ![hextiles bezirke](http://www.drawingdata.net/offwahlen_basics2017_test/hextiles_bezirke.png)
 - verzerrte Gemeinden: ![gemeinden](http://www.drawingdata.net/offwahlen_basics2017_test/gemeinden.png)
 - Parlaments-Ansicht: ![parlament](http://www.drawingdata.net/offwahlen_basics2017_test/parlament.png)
@@ -91,6 +95,8 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
 - einfaches Teilen der Inhalte (Grafiken, eventuell Daten)
 - wow effekt
 - die geschichte muss einfach zu verstehen sein und sich selbst erzählen.
+- LESS
+- Optional: Mehrsprachigkeit -> Minderheitensprachen (Serbisch, Türkisch, Slowenisch, Kroatisch,...) und Englisch, crowdsourcen der übersetzungen
 
 ## Umsetzung
 
