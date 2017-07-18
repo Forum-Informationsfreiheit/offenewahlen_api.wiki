@@ -77,6 +77,7 @@ In postgresql wird mittels ORM für jede Klasse in `viz.models.py` ein Table ang
 
 Die Django-App liefert JSON an das Frontend.
 
+```json
 {
 	[
 		{
@@ -101,7 +102,7 @@ Die Django-App liefert JSON an das Frontend.
 		.
 	]
 }
-
+```
 
 
 
