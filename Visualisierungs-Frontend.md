@@ -24,6 +24,7 @@ Gute Geschichte erzählen. Dazu Wahl-ExpertIn und DesignerIn einbinden in der En
 - Rolle Verschwörungstheorien und Fake-News
 - Medien (/Social Media) Beeinflussung: Twitter Bots
 - Minderheiten: aufbereiten der Wahlergebnis speziell mit Minderheiten bzw. Fremdsprachige als Zielgruppe
+- Glaubwürigkeit: sind Wahlen, Demokratie überhaupt noch glaubwürdig?
 
 ### Daten zum Verknüpfen
 
@@ -85,6 +86,7 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
 
 - mobile friendly, responsive
 - piwik integriert
+- optional: korrekturen von daten explizit anzeigen bzw. erforschbar machen. mut zum fehler!
 - konsistente und gut kommunizierte Story
 - Basis-Visualsierungen
   - Karte zu Auszählungs-Stand
