@@ -1,4 +1,3 @@
-
 ## Anforderungen
 - Doku zu Setup Prozess: Wie bringt man App selber zum Laufen?
 - Doku zu Datenmodellen
@@ -12,17 +11,11 @@
 
 ## Evaluierung
 
-
-
-
-
-
 ## Datenmodelle
-
 
 ### XML
 
-Das BMI liefert die Ergebnisse als XML aus.
+Das BMI liefert die Ergebnisse vermutlich bei der NRW17 zum ersten Mal als XML aus. Da wir noch nicht wissen, wie der Datenstandard aussieht, haben wir selber einen zum Testen erstellt. 
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -48,6 +41,25 @@ Das BMI liefert die Ergebnisse als XML aus.
 ```
 
 Das Beispiel-XML `example.xml` ist für Testzwecke online unter [http://stefankasberger.at/wp-content/uploads/example.xml](http://stefankasberger.at/wp-content/uploads/example.xml) aufzufinden.
+
+Folgende 4 Ergebnisse sind darin enthalten:
+
+**41747: Vöcklamarkt**
+- fehler: `eligible_voters` ist kleiner als `votes`
+
+**80204: Bezau**
+- fehler: summe der partei-stimmen ist nicht gleich `valid`
+
+**70367: Wattens**
+- alles korrekt
+- `gruene` ist ausreisser
+- `invalid` ist ausreisser
+
+**30917: Hirschbach**
+- alles korrekt
+- `timestamp` nach 17h
+
+
 
 ### TXT 
 
