@@ -2,7 +2,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 
 **Wiki-Seiten**
 - [Datenimport](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Datenimport)
-- [Datenaufbereitung](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Daten-Aufbereitung)
+- [Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Daten-ausliefern)
 - [Frontend (Visualisierung)](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Frontend-(Visualisierungen))
 - [Launch](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Launch)
 - [Stats Dashboard](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Stats-Dashboard)
