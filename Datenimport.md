@@ -1,26 +1,27 @@
 Lead: Stefan
 
-Runterladen der Ergebnisse ab 17h vom BMI. Daten (XML) via Web-Request und in die postgreSQL Datenbank speichern (Datenformat in DB wird angelehnt an [API](https://github.com/OKFNat/offenewahlen-api)). Beachten: Die Daten zu einem Wahlsprengel können aktualisiert werden, es sind also mehrere Eintragungen zu ein und der selben spatial_id möglich. Bei DB-Design bedenken!
+Verschiedenste Daten müssen zuerst in die postgreSQL der Django-App geladen werden. Vor allem die Ergebnisse, die als XML vom BMI ausgeliefert werden, müssen runtergeladen und dann in die Datenbank importiert werden. Weiters braucht es auch eine Schnittstelle für das TXT-Format, sowie JSON-Files mit Parteien und Gemeinden. Der Import muss gescheduled sowie manuell gestartet werden können.
+
+Beachten: Die Daten zu einem Wahlsprengel können aktualisiert werden, es sind also mehrere Eintragungen zu ein und der selben spatial_id möglich. Bei DB-Design bedenken!
 
 ## Anforderungen
 
-Es braucht auch ein Backend, mit dem manuel die Daten runtergeladen und in die DB importiert werden können (via Button). Ob mit Anmeldung, über nur intern bekannte URL oder anderer Lösung muss geklärt werden. Weiters ist ein pre-scheduled Process nötig, wann versucht werden soll von der BMI-API die Daten runter zu laden.
-
-- Download der XML Datei aus dem Web
-  - pre-scheduled: mittels Cron-Job, CSV-Datei oder hardcoded
-  - via manuellen Aufruf (via Login in Backend, oder via Frontend URL Call)
-- Konvertierung der Daten aus der XML Datei in die vorgebebene Datenstruktur der postgreSQL-Datenbank
-- Datenbank Modell für die Wahldaten
+- Scheduling des XML-Imports via `config.json` sowie direkt via Function-Call
+- Download der Rohdaten (XML, TXT) via Web-Request
+- Importieren von Daten aus JSON und CSV Files (Ergebnisse, Geometrien, Parteien, Gemeindein)
+- Speichern der Rohdaten (XML, TXT, JSON) in postgresql-DB
+- Importieren der Ergebnisse (XML + TXT) in die postgreSQL-Datenbank
+- Datenmodelle für Rohdaten (XML + TXT) und postgresql-Datenbank
 - Import einer alten Wahl zum Testen
 - Import des alten TXT-Fileformats als Fallback
 - Import von Partei-Listen
 - Import von Gemeinde-Listen
+- Importieren einer vergangenen Wahl zum Testen
+- Sparsames Aktualisieren der postgresql-Eintragungen: schauen, Datei neu ist und dann Gemeindeergebnis für Gemeindeergebnis abfragen, vergleichen und wenn nötig neue Werte abspeichern
+- Testen der Datenimporte auf Konsistenz, Korrektheit und Komplettheit der Daten
+  - Dateitypen
+  - Summe valide Stimmen und invalide Stimmen gleich Stimmen
+  - Summe Stimmen der Parteien gleich valide Stimmen
+  - Stimmen kleiner gleich Zahl der Wahlberechtigten
 
-## Umsetzung
-
-Aktuell denken wir darüber nach eine Flask-App auf Heroku aufzusetzen. Django ist auch eine Überlegung.
-
-- Heuristiken für Korrektheit und Komplettheit
-- Calls und Scheduling von Datendownload soll in App gemacht werden.
-
-## Evaluierung
+## Validierung
