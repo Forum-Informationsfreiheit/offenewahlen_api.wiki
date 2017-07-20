@@ -14,8 +14,8 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 - Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
 
 **Mitmachen**
-- [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) schliessen
-- bei den Visualisierungen helfen: eine Visualisierung übernehmen, Grafische Elemente gestalten, Design und Layout mithelfen, etc.
-- beim Ausarbeiten der Story helfen
-- beim Programmieren der Django-App helfen
+- [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) erstellen und schliessen
+- Design: Daten-Visualisierungen mithelfen, grafische Elemente gestalten, Design und Layout, etc.
+- Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
+- Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
 - bei der Doku helfen
