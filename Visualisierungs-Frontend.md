@@ -85,6 +85,7 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
 ## Anforderungen
 
 - mobile friendly, responsive
+- Es den Usern einfach ermöglichen, die Inhalte zu teilen.
 - piwik integriert
 - optional: korrekturen von daten explizit anzeigen bzw. erforschbar machen. mut zum fehler!
 - konsistente und gut kommunizierte Story
