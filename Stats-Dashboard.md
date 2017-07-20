@@ -1,0 +1,1 @@
+Dashboard für die statistische Kontrolle der Visualisierungen und Daten für das Team. Wird unter /stats dargestellt.
