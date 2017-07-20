@@ -1,5 +1,9 @@
 Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
 
+Das Projekt wird mittels eine Django-App, die auf Heroku deployed wird, umgesetzt. Die Visualisierungen werden als normale HTML5 Seite mittels JavaScript (jQuery + D3.js) online gestellt.
+
+Der gesamte Quellcode ist Open Source unter der [MIT Lizenz](https://opensource.org/licenses/MIT).
+
 **Wiki-Seiten**
 - [1. Daten importieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Daten-importieren)
 - [2. Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Daten-ausliefern)
