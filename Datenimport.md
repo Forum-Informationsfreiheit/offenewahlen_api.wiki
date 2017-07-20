@@ -11,6 +11,10 @@ Es braucht auch ein Backend, mit dem manuel die Daten runtergeladen und in die D
   - via manuellen Aufruf (via Login in Backend, oder via Frontend URL Call)
 - Konvertierung der Daten aus der XML Datei in die vorgebebene Datenstruktur der postgreSQL-Datenbank
 - Datenbank Modell für die Wahldaten
+- Import einer alten Wahl zum Testen
+- Import des alten TXT-Fileformats als Fallback
+- Import von Partei-Listen
+- Import von Gemeinde-Listen
 
 ## Umsetzung
 
