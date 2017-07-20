@@ -19,3 +19,18 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 - Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
 - Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
 - bei der Doku helfen
+
+## Plan
+
+1. Warte-Seite online stellen
+2. Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
+3. Datenimport entwickeln
+4. Vergangene Wahl importieren
+5. Datenauslieferung entwickeln
+6. Story und Design für Frontend überlegen
+7. Visualisierung für Frontend entwickeln
+8. Launch-Ablauf ausarbeiten und umsetzen
+9. Probe-Launch
+10. Dokumentation abschliessen
+
+Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
