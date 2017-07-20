@@ -29,8 +29,9 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 5. Datenauslieferung entwickeln
 6. Story und Design für Frontend überlegen
 7. Visualisierung für Frontend entwickeln
-8. Launch-Ablauf ausarbeiten und und Setup aufsetzen
-9. Probe-Launch
-10. Dokumentation abschliessen
+8. Stats-Dashboard für Qualitätssicherung entwickeln
+9. Launch-Ablauf ausarbeiten und und Setup aufsetzen
+10. Probe-Launch
+11. Dokumentation abschliessen
 
 Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
