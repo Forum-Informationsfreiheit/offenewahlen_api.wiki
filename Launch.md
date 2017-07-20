@@ -1,12 +1,5 @@
 Launch von [nrw.offenewahlen.at](http://nrw.offenewahlen.at) am 15. Oktober 2017 kurz nach 17 Uhr bei der Wahl-Daten-Party im metalab.
 
-## Todo
-- überlegen, wie der Launch ablaufen könnte bzw. sollte. 
-- Frage stellen: Was könnte am Wahlabend alles passieren?
-  - Twitter Storm
-  - Ergebnisse werden nicht akzeptiert: Verschwörungs-Theorien
-  - Einflussnahme von Aussen: z. B. Russland
-
 ## Anforderungen
 
 Siehe auch unter [Deployment](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Deployment).
