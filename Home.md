@@ -29,7 +29,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 5. Datenauslieferung entwickeln
 6. Story und Design für Frontend überlegen
 7. Visualisierung für Frontend entwickeln
-8. Launch-Ablauf ausarbeiten und umsetzen
+8. Launch-Ablauf ausarbeiten und und Setup aufsetzen
 9. Probe-Launch
 10. Dokumentation abschliessen
 
