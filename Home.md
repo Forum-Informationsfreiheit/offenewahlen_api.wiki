@@ -11,7 +11,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 **Kommunikation + PM**
 - GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
 - GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
-- Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest.
+- Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
 
 **Mitmachen**
 - [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) schliessen
