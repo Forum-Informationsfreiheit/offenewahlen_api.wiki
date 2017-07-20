@@ -1,4 +1,5 @@
 ## Anforderungen
+
 - Doku zu Setup Prozess: Wie bringt man App selber zum Laufen?
 - Doku zu Datenmodellen
 - Doku zum Repository: Mitmachen, Projekt, 
@@ -101,12 +102,13 @@ Die Django-App liefert JSON an das Frontend.
 			'spatial_id': '',
 			'ts_result': '',
 			'ts_storage': '',
-			'spoe': '',
-			'fpoe': '',
-			'oevp': '',
-			'neos': '',
-			'gruene': '',
-			'kpoe': '',
+			'party_votes': [
+				'spoe': '',
+				'oevp': '',
+				.
+				.
+				.
+			],
 			'is_final': ''
 		},
 		.
