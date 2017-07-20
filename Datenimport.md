@@ -10,7 +10,7 @@ Beachten: Die Daten zu einem Wahlsprengel können aktualisiert werden, es sind a
 - Download der Rohdaten (XML, TXT) via Web-Request
 - Importieren von Daten aus JSON und CSV Files (Ergebnisse, Geometrien, Parteien, Gemeindein)
 - Speichern der Rohdaten (XML, TXT, JSON) in postgresql-DB
-- Importieren der Ergebnisse (XML + TXT) in die postgreSQL-Datenbank
+- Importieren der Ergebnisse (XML + TXT) in die postgreSQL-Datenbank. Speichern der Ergebnisse der Checks.
 - Datenmodelle für Rohdaten (XML + TXT) und postgresql-Datenbank
 - Import einer alten Wahl zum Testen
 - Import des alten TXT-Fileformats als Fallback
