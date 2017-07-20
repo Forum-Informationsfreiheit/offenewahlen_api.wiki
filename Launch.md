@@ -20,6 +20,8 @@ Siehe auch unter [Deployment](https://github.com/OKFNat/offenewahlen-nrw17/wiki/
 - manuelles Aktivieren der Processing-Page
 
 **Launch**
+- Email für Mailingliste vorbereiten
+- Tweets und Facebook Posts vorbereiten
 
 Siehe [Visualisierungs-Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Visualisierungs-Frontend).
 
@@ -35,6 +37,8 @@ Siehe [Visualisierungs-Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wi
 - manuelles aktivieren des Launches. Möglicherweise eine kurze Animation (Rakete startet oder so).
 - Tweet und FB-Post mit Launch aussenden: "Daten check, Visualsierengen check - Website ist online!"
 - Tweet und FB-Post mit Bedanken bei Team und Partner aussenden
+- Slack zum Teilen aufrufen
+- Mailingliste
 
 ## Validierung
 
