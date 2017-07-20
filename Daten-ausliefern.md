@@ -1,11 +1,12 @@
 Lead: Stefan
 
-Daten der postgreSQL Datenbank für das Visualisierungs-Frontend aufbereiten und ausliefern (JSON).
+Daten der postgreSQL Datenbank für das Visualisierungs-Frontend als JSON aufbereiten und ausliefern.
 
 ## Anforderungen
 
-- Ausliefern als JSON. Spezifikation siehe [Dokumentation](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Dokumentation#json). Offen spezifizieren.
+- Abfrage zum Erzeugen des JSON schreiben. Offen spezifizieren, siehe [Dokumentation](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Dokumentation#json).
 - Testen, ob Daten in JSON gleich Daten aus Rohdaten gleich Daten aus postgresql-DB.
+- Abfrage zum Erzeugen des JSON schreiben.
 
 ## Validieren
 
