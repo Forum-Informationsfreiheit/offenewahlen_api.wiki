@@ -6,7 +6,8 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 - [3. Daten visualisieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Daten-visualisieren)
 - [4. Qualitätssicherung](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Qualit%C3%A4tssicherung)
 - [5. App launchen](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-App-launchen)
-- [6. Dokumentieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/6.-Dokumentieren)
+- [Dokumentieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Dokumentieren)
+- [Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Projekt-Management)
 
 **Kommunikation + PM**
 - GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
