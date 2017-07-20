@@ -8,6 +8,6 @@ Daten der postgreSQL Datenbank für das Visualisierungs-Frontend als JSON aufber
 - Testen, ob Daten in JSON gleich Daten aus Rohdaten gleich Daten aus postgresql-DB.
 - Abfrage zum Erzeugen des JSON schreiben.
 
-## Validieren
+## Validierung
 
 
