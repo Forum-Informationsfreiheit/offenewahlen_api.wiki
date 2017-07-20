@@ -87,6 +87,7 @@ Ein ganz grobes Beispiel, in welche Richtung es gehen könnte: [Beispiel](http:/
 - mobile friendly, responsive
 - Es den Usern einfach ermöglichen, die Inhalte zu teilen.
 - piwik integriert
+- manuelles aktivieren des Launches. Möglicherweise eine kurze Animation (Rakete startet oder so).
 - optional: korrekturen von daten explizit anzeigen bzw. erforschbar machen. mut zum fehler!
 - konsistente und gut kommunizierte Story
 - Basis-Visualsierungen
