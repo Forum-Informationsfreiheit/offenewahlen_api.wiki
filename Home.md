@@ -1,13 +1,12 @@
 Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
 
 **Wiki-Seiten**
-- [Datenimport](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Datenimport)
-- [Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Daten-ausliefern)
-- [Frontend (Visualisierung)](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Frontend-(Visualisierungen))
-- [Launch](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Launch)
-- [Stats Dashboard](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Stats-Dashboard)
-- [Deployment](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Deployment)
-- [Dokumentation](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Dokumentation)
+- [1. Daten importieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Daten-importieren)
+- [2. Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Daten-ausliefern)
+- [3. Daten visualisieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Daten-visualisieren)
+- [4. Qualitätssicherung](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Qualit%C3%A4tssicherung)
+- [5. App launchen](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-App-launchen)
+- [6. Dokumentieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/6.-Dokumentieren)
 
 **Kommunikation + PM**
 - GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
