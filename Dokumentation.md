@@ -8,9 +8,7 @@
 - Wiki als Wissensammlung: Design, Ressourcen, Projekt-Management,
 - Issues für Tasks nutzen
 
-## Umsetzung
-
-## Evaluierung
+## Validieren
 
 ## Datenmodelle
 
