@@ -40,3 +40,14 @@ Der gesamte Quellcode ist Open Source unter der [MIT Lizenz](https://opensource.
 11. Dokumentation abschliessen
 
 Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
+
+**Termine / Fristen**
+- 25.07. Sammeln der Unterstützungserklärungen bis 18. August
+- 18.08. Letzter Termin Landeswahlvorschläge
+- 28.08. Letzter Termin Bundeswahlvorschläge
+- 11.10. Letzter Termin Wahlkarten-Anträge schriftlich
+- 13.10. Letzter Termin Wahlkarten-Anträge persönlich
+- 15.10. Wahltag
+- 16.10. Auszählung der Briefwahl
+
+[Quelle](http://www.wienerzeitung.at/nachrichten/wahlen/nationalratswahl/905276_Termine-Fristen-Verfahren.html)
