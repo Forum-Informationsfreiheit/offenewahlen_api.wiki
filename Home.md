@@ -4,7 +4,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 
 Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Oktober ab 17 Uhr versprochen bekommen haben, wollen wir die Daten nutzen und datenjournalistisch im Web eine interessante Geschichte aufbereiten. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
 
-**Wiki-Seiten**
+**Inhalt**
 - [1. Daten importieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Daten-importieren)
 - [2. Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Daten-ausliefern)
 - [3. Daten visualisieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Daten-visualisieren)
@@ -13,11 +13,6 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - [Dokumentieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Dokumentieren)
 - [Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Projekt-Management)
 
-**Kommunikation + PM**
-- GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
-- GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
-- Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
-
 **Mitmachen**
 - [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) erstellen und schliessen
 - Design: Daten-Visualisierungen mithelfen, grafische Elemente gestalten, Design und Layout, etc.
@@ -25,6 +20,11 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
 - bei der Doku helfen
 - [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
+
+**Kommunikation + PM**
+- GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
+- GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
+- Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
 
 ## Plan
 
