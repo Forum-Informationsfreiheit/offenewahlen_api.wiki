@@ -27,6 +27,7 @@ Der gesamte Quellcode ist Open Source unter der [MIT Lizenz](https://opensource.
 
 ## Plan
 
+**Projekt-Plan**
 1. Warte-Seite online stellen
 2. Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
 3. Datenimport entwickeln
