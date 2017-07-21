@@ -4,6 +4,10 @@ Das Projekt wird mittels eine Django-App, die auf Heroku deployed wird, umgesetz
 
 Der gesamte Quellcode ist Open Source unter der [MIT Lizenz](https://opensource.org/licenses/MIT).
 
+**Ziel**
+
+Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Oktober ab 17 Uhr versprochen bekommen haben, wollen wir die Daten nutzen und datenjournalistisch im Web eine interessante Geschichte aufbereiten. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source, soll kontinuierlich verbessert werden und in Zukunft als Ausgangsbasis für diverse Analysen und Visualisierungen bei Wahlen dienen.
+
 **Wiki-Seiten**
 - [1. Daten importieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Daten-importieren)
 - [2. Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Daten-ausliefern)
@@ -24,6 +28,7 @@ Der gesamte Quellcode ist Open Source unter der [MIT Lizenz](https://opensource.
 - Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
 - Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
 - bei der Doku helfen
+- [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
 
 ## Plan
 
