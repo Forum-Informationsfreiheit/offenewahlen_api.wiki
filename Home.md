@@ -49,5 +49,7 @@ Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://gith
 - 13.10. Letzter Termin Wahlkarten-Anträge persönlich
 - 15.10. Wahltag
 - 16.10. Auszählung der Briefwahl
+- 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
+- 14.11. Letzer Termin Konstitutierung des Nationalrates
 
 [Quelle](http://www.wienerzeitung.at/nachrichten/wahlen/nationalratswahl/905276_Termine-Fristen-Verfahren.html)
