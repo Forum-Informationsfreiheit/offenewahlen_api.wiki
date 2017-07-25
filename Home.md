@@ -21,6 +21,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - Web-Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
 - Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
 - bei der Doku helfen
+- [Newsletter](http://offenewahlen.at/newsletter) abonnieren
 - [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
 
 **Kommunikation + PM**
