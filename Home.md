@@ -17,8 +17,8 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 **Mitmachen**
 - [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) erstellen und schliessen
-- Design: Daten-Visualisierungen mithelfen, grafische Elemente gestalten, Design und Layout, etc.
-- Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
+- Web-Design / Grafik: Daten-Visualisierungen mithelfen, grafische Elemente gestalten, Design und Layout, etc.
+- Web-Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
 - Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
 - bei der Doku helfen
 - [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
