@@ -16,11 +16,12 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - [Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Projekt-Management)
 
 **Mitmachen**
-- [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) erstellen und schliessen
+- [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) erstellen oder schliessen
 - Web-Design / Grafik: Daten-Visualisierungen mithelfen, grafische Elemente gestalten, Design und Layout, etc.
 - Web-Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
 - Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
-- bei der Doku helfen
+- Texte übersetzen
+- Dokumentation verbessern
 - [Newsletter](http://offenewahlen.at/newsletter) abonnieren
 - [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
 
