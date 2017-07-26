@@ -30,7 +30,8 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
 
 **Ressourcen**
-- [Materialien](https://github.com/OKFNat/offenewahlen-at) von Offene Wahlen (Logos, etc.)
+- [Materialien](https://github.com/OKFNat/offenewahlen-at): Logos, etc.
+- [Wiki](https://github.com/OKFNat/offenewahlen-at/wiki): von Wahlrecht über Wahlforschung bis hin zu Open Data
 - [Website](http://offenewahlen.at/)
 
 ## Plan
