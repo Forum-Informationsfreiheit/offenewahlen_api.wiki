@@ -35,6 +35,23 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - [Wiki](https://github.com/OKFNat/offenewahlen-at/wiki): von Wahlrecht über Wahlforschung bis hin zu Open Data
 - [Website](http://offenewahlen.at/)
 
+## Die Nationalratswahl 2017
+
+Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen Akteuren erst ab 17 Uhr zur Verfügung gestellt.
+
+Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nationalrats-Sitze aussenden.
+
+**Termine / Fristen**
+- 25.07. Sammeln der Unterstützungserklärungen bis 18. August
+- 18.08. Letzter Termin Landeswahlvorschläge
+- 28.08. Letzter Termin Bundeswahlvorschläge
+- 11.10. Letzter Termin Wahlkarten-Anträge schriftlich
+- 13.10. Letzter Termin Wahlkarten-Anträge persönlich
+- 15.10. Wahltag
+- 16.10. Auszählung der Briefwahl
+- 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
+- 14.11. Letzer Termin Konstitutierung des Nationalrates
+
 ## Plan
 
 **Projekt-Plan**
@@ -51,14 +68,3 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 11. Dokumentation abschliessen
 
 Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
-
-**Termine / Fristen**
-- 25.07. Sammeln der Unterstützungserklärungen bis 18. August
-- 18.08. Letzter Termin Landeswahlvorschläge
-- 28.08. Letzter Termin Bundeswahlvorschläge
-- 11.10. Letzter Termin Wahlkarten-Anträge schriftlich
-- 13.10. Letzter Termin Wahlkarten-Anträge persönlich
-- 15.10. Wahltag
-- 16.10. Auszählung der Briefwahl
-- 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
-- 14.11. Letzer Termin Konstitutierung des Nationalrates
