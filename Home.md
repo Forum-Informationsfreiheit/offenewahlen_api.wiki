@@ -52,6 +52,18 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 - 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
 - 14.11. Letzer Termin Konstitutierung des Nationalrates
 
+**Parteien**
+- SPÖ
+- ÖVP
+- FPÖ
+- Grüne
+- NEOS
+- Liste Pilz: ??
+- KPÖ / Junge Grüne: ??
+- Schnell: ??
+- Düringer: ??
+- Liste Anti-EU: ??
+
 ## Plan
 
 **Projekt-Plan**
