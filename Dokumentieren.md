@@ -16,6 +16,7 @@
 
 #### municipalities_20170101
 
+- raw: CSV file `municipalities_regional-electoral-districts_20170101_1.csv`
 - v1: angereichert mit Daten aus `municipalities_regional-electoral-districts_20170101_1.csv`
 - v2: angereichert mit Bezirken und Bundesländern aus `states2districts_20170101`
 
@@ -200,7 +201,7 @@ Beispiel:
       "20727"
     ],
     "name": "Villach"
-  },
+  }
 }
 ```
 
@@ -220,9 +221,11 @@ Aktuell sind folgende Tables vorhaden:
 ### Test-Daten
 
 #### NRW2013
+
 Ergebisse der NRW13 auf Gemeindeebene.
 
-- v2: 
+- raw: Rohdaten von Flooh Perlot
+- v1: 
   - löschen folgender Attribute: m 
   - ausbessern der Parteikürzel von: Piraten, Der Wandel, Team Stronach, 
   - Bei der Gemeindekennzahl das "G" entfernt
