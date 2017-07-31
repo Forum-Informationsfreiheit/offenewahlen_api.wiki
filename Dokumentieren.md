@@ -12,7 +12,214 @@
 
 ## Datenmodelle
 
-### Ergebnis XML
+### Basisdaten
+
+#### municipalities_20170101
+
+- v1: angereichert mit Daten aus `municipalities_regional-electoral-districts_20170101_1.csv`
+- v2: angereichert mit Bezirken und Bundesländern aus `states2districts_20170101`
+
+Liste mit allen Gemeinden Österreichs am Stichtag 1. Januar 2017. Diese Datei wird zum Setup von #NRW17 verwendet.
+
+Attribute:
+- district: Bezirk
+- municipality_code: Gemeinde-Code
+- municipality_id: Gemeindekennzahl
+- name: Name der Gemeinde
+- regional_electoral_district: Kurzbezeichnung des Regionalwahlkreises, in dem die Gemeinde liegt
+- state: Bundesland, in dem die Gemeinde liegt.
+
+```json
+[
+  {
+    "district": "Eisenstadt",
+    "municipality_code": "10101",
+    "municipality_id": "10101",
+    "name": "Eisenstadt",
+    "regional_electoral_district": "1A",
+    "state": "Burgenland"
+  },
+  .
+  .
+  .
+]
+```
+
+#### parties
+
+Liste mit allen bekannten Parteien.
+
+Attribute:
+- full_name: Vollständiger Name der Partei
+- short_name: Kürzel der Partei
+- family: Zugehörigkeit zur Partei-Familie (EU)
+- wikidata_id: ID des zugehörigen Wikidata Items
+- website: url zur offiziellen Website
+- description: kurze Beschreibung der Partei
+
+```json
+{
+	[
+		{
+			"full_name": "Kommunistische Partei Österreichs",
+			"short_name": "kpoe",
+			"family": "Europäische Linke (Q202649)",
+			"wikidata_id": "Q161118",
+			"website": "http://kpoe.at/",
+			"description": ""
+		},
+		.
+		.
+		.
+	]
+}
+```
+
+#### elections
+
+Liste an Wahlen
+
+Attribute:
+- full_name: Vollständige Bezeichnung der Wahl
+- short_name: Kurzbezeichnung / Akronym der Wahl, zb. NRW17
+- election_type: Art der Wahl, zB Präsidentenwahl, Nationalratswahl
+- election_day: Wahltag, als `yyyy-mm-dd`
+- administrative_level: federal, state, district oder municipal
+- wikidata_id: Wikidate ID des dazugehörigen Items
+
+```json
+{
+	[
+		{
+			"full_name": "Nationalratswahl in Österreich 2013",
+			"short_name": "nrw13",
+			"election_type": "Nationalratswahl",
+			"election_day": "2013-09-29",
+			"administrative_level": "national",
+			"wikidata_id": "Q1386143"
+		}
+	]
+}
+```
+
+#### states2districts_20170101
+
+Mapping von allen Bezirken mit den zugehörigen Bundesländern.
+
+Attribute:
+- NAME_DISTRICT: Bezirksname
+- ID_DISTRICT: Ziffer für Bezirk (2+3 Stelle des Gemeinde-Codes, zB 91582 = 15)
+- ID_STATE: Ziffer für Bundesland (erste Stelle des Gemeinde-Codes, zB 91582 = 9)
+- NAME_STATE: Name Bundesland
+
+```json
+{
+  "ID_STATE": {
+    "name": "NAME_STATE
+    "districts": {
+        "ID_DISTRICT": "NAME_DISTRICT",
+        .
+        .
+        .
+    }
+  },
+  .
+  .
+  .
+}
+```
+
+
+Beispiel:
+```json
+{
+  "1": {
+    "name": "Burgenland",
+    "districts": {
+        "1": "Eisenstadt",
+        "2": "Rust",
+        "3": "Eisenstadt-Umgebung",
+        "4": "Güssing",
+        "5": "Jennersdorf",
+        "6": "Mattersburg",
+        "7": "Neusiedl am See",
+        "8": "Oberpullendorf",
+        "9": "Oberwart"
+    }
+  }
+}
+```
+
+#### regional-electoral-district2municipalities_20170101
+
+Mapping aller Regionalwahlkreise mit den darin enthaltenen Gemeinden.
+
+Attribute:
+- MUNICIPALITY_CODE: Gemeinde-Code
+- SHORT_NAME: Kürzel für Regionalwahlkreis
+- REGIONAL_ELECTORAL_DISTRICT_NAME: Bezeichnung des Regionalwahlkreises
+
+```json
+{
+  "SHORT_NAME": {
+    "municipalities": [
+      "MUNICIPALITY_CODE",
+      .
+      .
+      .
+    ],
+    "name": "REGIONAL_ELECTORAL_DISTRICT_NAME"
+  },
+}
+```
+
+Beispiel:
+```json
+{
+  "2B": {
+    "municipalities": [
+      "20201",
+      "20701",
+      "20702",
+      "20703",
+      "20705",
+      "20707",
+      "20708",
+      "20710",
+      "20711",
+      "20712",
+      "20713",
+      "20719",
+      "20720",
+      "20721",
+      "20722",
+      "20723",
+      "20724",
+      "20725",
+      "20726",
+      "20727"
+    ],
+    "name": "Villach"
+  },
+}
+```
+
+### postgreSQL
+
+In postgresql wird mittels ORM für jede Klasse in `viz.models.py` ein Table angelegt. Am besten direkt in der Datei nachlesen, welche Daten gespeichert werden.
+
+Aktuell sind folgende Tables vorhaden:
+- Election: Wahlen
+- RegionalElectoralDistrict: Regionalwahlkreise
+- Party: Parteien
+- Municipality: Gemeinden
+- MunicipalityResult: Ergebnisse auf Gemeindeebene (ohne Partei-Ergebnisse)
+- PartyResult: Partei-Ergebnisse auf Gemeindeebene
+- RawData: Rohdaten
+
+### Test-Daten
+
+#### Ergebnis XML
 
 Das BMI liefert die Ergebnisse vermutlich bei der NRW17 zum ersten Mal als XML aus. Da wir noch nicht wissen, wie der Datenstandard aussieht, haben wir selber einen zum Testen erstellt. 
 
@@ -58,167 +265,7 @@ Folgende 4 Ergebnisse sind darin enthalten:
 - alles korrekt
 - `timestamp` nach 17h
 
-
-
-### Ergebnis TXT 
-
-### postgreSQL
-
-In postgresql wird mittels ORM für jede Klasse in `viz.models.py` ein Table angelegt. Am besten direkt in der Datei nachlesen, welche Daten gespeichert werden.
-
-Aktuell sind folgende Tables vorhaden:
-- Election: Wahlen
-- RegionalElectoralDistrict: Regionalwahlkreise
-- Party: Parteien
-- Municipality: Gemeinden
-- MunicipalityResult: Ergebnisse auf Gemeindeebene (ohne Partei-Ergebnisse)
-- PartyResult: Partei-Ergebnisse auf Gemeindeebene
-- RawData: Rohdaten
-
-### Basisdaten
-
-#### municipalities_20170101
-
-- v1: angereichert mit Daten aus `municipalities_regional-electoral-districts_20170101_1.csv`
-- v2: angereichert mit Bezirken und Bundesländern aus `states2districts_20170101`
-
-Liste mit allen Gemeinden Österreichs am Stichtag 1. Januar 2017. Diese Datei wird zum Setup von #NRW17 verwendet.
-
-Attribute:
-- district: Bezirk
-- municipality_code: Gemeinde-Code
-- municipality_id: Gemeindekennzahl
-- name: Name der Gemeinde
-- regional_electoral_district: Kurzbezeichnung des Regionalwahlkreises, in dem die Gemeinde liegt
-- state: Bundesland, in dem die Gemeinde liegt.
-
-```
-[
-  {
-    "district": "Eisenstadt",
-    "municipality_code": "10101",
-    "municipality_id": "10101",
-    "name": "Eisenstadt",
-    "regional_electoral_district": "1A",
-    "state": "Burgenland"
-  },
-  .
-  .
-  .
-]
-```
-
-#### parties
-
-Liste mit allen bekannten Parteien.
-
-Attribute:
-- full_name: Vollständiger Name der Partei
-- short_name: Kürzel der Partei
-- family: Zugehörigkeit zur Partei-Familie (EU)
-- wikidata_id: ID des zugehörigen Wikidata Items
-- website: url zur offiziellen Website
-- description: kurze Beschreibung der Partei
-```
-{
-	[
-		{
-			"full_name": "Kommunistische Partei Österreichs",
-			"short_name": "kpoe",
-			"family": "Europäische Linke (Q202649)",
-			"wikidata_id": "Q161118",
-			"website": "http://kpoe.at/",
-			"description": ""
-		},
-		.
-		.
-		.
-	]
-}
-
-#### elections
-
-Liste an Wahlen
-
-Attribute:
-- full_name: Vollständige Bezeichnung der Wahl
-- short_name: Kurzbezeichnung / Akronym der Wahl, zb. NRW17
-- election_type: Art der Wahl, zB Präsidentenwahl, Nationalratswahl
-- election_day: Wahltag, als `yyyy-mm-dd`
-- administrative_level: federal, state, district oder municipal
-- wikidata_id: Wikidate ID des dazugehörigen Items
-
-```
-{
-	[
-		{
-			"full_name": "Nationalratswahl in Österreich 2013",
-			"short_name": "nrw13",
-			"election_type": "Nationalratswahl",
-			"election_day": "2013-09-29",
-			"administrative_level": "national",
-			"wikidata_id": "Q1386143"
-		}
-	]
-}
-```
-
-#### states2districts_20170101
-
-Mapping von allen Bezirken mit den zugehörigen Bundesländern.
-
-#### regional-electoral-district2municipalities_20170101
-
-Mapping aller Regionalwahlkreise mit den darin enthaltenen Gemeinden.
-
-Attribute:
-- MUNICIPALITY_CODE: Gemeinde-Code
-- SHORT_NAME: Kürzel für Regionalwahlkreis
-- REGIONAL_ELECTORAL_DISTRICT_NAME: Bezeichnung des Regionalwahlkreises
-
-```
-{
-  "SHORT_NAME": {
-    "municipalities": [
-      "MUNICIPALITY_CODE",
-      .
-      .
-      .
-    ],
-    "name": "REGIONAL_ELECTORAL_DISTRICT_NAME"
-  },
-}
-```
-
-```
-{
-  "2B": {
-    "municipalities": [
-      "20201",
-      "20701",
-      "20702",
-      "20703",
-      "20705",
-      "20707",
-      "20708",
-      "20710",
-      "20711",
-      "20712",
-      "20713",
-      "20719",
-      "20720",
-      "20721",
-      "20722",
-      "20723",
-      "20724",
-      "20725",
-      "20726",
-      "20727"
-    ],
-    "name": "Villach"
-  },
-}
-```
+#### Ergebnis TXT 
 
 ### Frontend JSON
 
@@ -251,6 +298,3 @@ Die Django-App liefert JSON an das Frontend.
 	]
 }
 ```
-
-
-
