@@ -219,6 +219,66 @@ Aktuell sind folgende Tables vorhaden:
 
 ### Test-Daten
 
+#### NRW2013
+Ergebisse der NRW13 auf Gemeindeebene.
+
+- v2: 
+  - löschen folgender Attribute: invalid, votes, m, valid, id, 
+  - ausbessern der Parteikürzel von: Piraten, Der Wandel, Team Stronach, 
+  - Bei Gemeindekennzahl das "G" entfernt
+
+Attribute:
+- MUNICIPALITY_CODE: Gemeindecode
+- SHORT_PARTY_NAME: Kürzel der Partei
+- VOTES: Zahl der Stimmen
+
+```json
+{
+  "MUNICIPALITY_CODE": {
+    "SHORT_PARTY_NAME": "VOTES",
+    "spoe": "303",
+    "team stronach": "59",
+    "oevp": "32",
+    "fpoe": "133",
+    "gruene": "31",
+    "euaus": "None",
+    "cpoe": "None",
+    "pirat": "9",
+    "der wandel": "None",
+    "slp": "None",
+    "bzoe": "26",
+    "neos": "2"
+  },
+  .
+  .
+  .
+```
+
+Beispiel:
+```json
+{
+  "61118": {
+    "kpoe": "26",
+    "spoe": "303",
+    "team stronach": "59",
+    "oevp": "32",
+    "fpoe": "133",
+    "gruene": "31",
+    "euaus": "None",
+    "votes": "627",
+    "cpoe": "None",
+    "valid": "621",
+    "pirat": "9",
+    "der wandel": "None",
+    "id": "1808",
+    "slp": "None",
+    "bzoe": "26",
+    "invalid": "6",
+    "neos": "2"
+  }
+}
+```
+ 
 #### Ergebnis XML
 
 Das BMI liefert die Ergebnisse vermutlich bei der NRW17 zum ersten Mal als XML aus. Da wir noch nicht wissen, wie der Datenstandard aussieht, haben wir selber einen zum Testen erstellt. 
