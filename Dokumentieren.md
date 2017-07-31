@@ -223,9 +223,9 @@ Aktuell sind folgende Tables vorhaden:
 Ergebisse der NRW13 auf Gemeindeebene.
 
 - v2: 
-  - löschen folgender Attribute: invalid, votes, m, valid, id, 
+  - löschen folgender Attribute: m 
   - ausbessern der Parteikürzel von: Piraten, Der Wandel, Team Stronach, 
-  - Bei Gemeindekennzahl das "G" entfernt
+  - Bei der Gemeindekennzahl das "G" entfernt
 
 Attribute:
 - MUNICIPALITY_CODE: Gemeindecode
