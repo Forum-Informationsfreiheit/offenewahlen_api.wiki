@@ -16,6 +16,8 @@
 
 #### municipalities_20170101
 
+#NRW17 Visualisierung: `data/setup/municipalities_20170101.json`
+
 - raw: CSV file `municipalities_regional-electoral-districts_20170101_1.csv`
 - v1: angereichert mit Daten aus `municipalities_regional-electoral-districts_20170101_1.csv`
 - v2: angereichert mit Bezirken und Bundesländern aus `states2districts_20170101`
@@ -48,6 +50,8 @@ Attribute:
 
 #### parties
 
+#NRW17 Visualisierung: `data/setup/parties.json`
+
 Liste mit allen bekannten Parteien.
 
 Attribute:
@@ -78,6 +82,8 @@ Attribute:
 
 #### elections
 
+#NRW17 Visualisierung: `data/setup/elections.json`
+
 Liste an Wahlen
 
 Attribute:
@@ -105,6 +111,8 @@ Attribute:
 
 #### states2districts_20170101
 
+#NRW17 Visualisierung: `data/setup/states2districts_20170101.json`
+
 Mapping von allen Bezirken mit den zugehörigen Bundesländern.
 
 Attribute:
@@ -130,7 +138,6 @@ Attribute:
 }
 ```
 
-
 Beispiel:
 ```json
 {
@@ -152,6 +159,8 @@ Beispiel:
 ```
 
 #### regional-electoral-district2municipalities_20170101
+
+#NRW17 Visualisierung: `data/setup/regional-electoral-district2municipalities_20170101.json`
 
 Mapping aller Regionalwahlkreise mit den darin enthaltenen Gemeinden.
 
@@ -222,6 +231,8 @@ Aktuell sind folgende Tables vorhaden:
 
 #### NRW2013
 
+#NRW17 Visualisierung: `data/test/nrw_2013_1.json`
+
 Ergebisse der NRW13 auf Gemeindeebene.
 
 - raw: Rohdaten von Flooh Perlot
@@ -283,6 +294,8 @@ Beispiel:
 ```
  
 #### Ergebnis XML
+
+#NRW17 Visualisierung: `data/test/example.xml`
 
 Das BMI liefert die Ergebnisse vermutlich bei der NRW17 zum ersten Mal als XML aus. Da wir noch nicht wissen, wie der Datenstandard aussieht, haben wir selber einen zum Testen erstellt. 
 
