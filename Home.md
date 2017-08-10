@@ -48,6 +48,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - [Wiki](https://github.com/OKFNat/offenewahlen-at/wiki): von Wahlrecht über Wahlforschung bis hin zu Open Data
 - [Website](http://offenewahlen.at/)
 - [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
+- [Wikipedia: Liste der politischen Parteien in Österreich](https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_%C3%96sterreich)
 
 ## Die Nationalratswahl 2017
 
