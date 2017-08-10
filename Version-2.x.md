@@ -4,7 +4,7 @@ Sammeln von Features für die nächste Version der App nach der #NRW17.
 
 ### Anforderungen
 - Ausliefern der Daten via restfull-API. Trennung des Zugangs zwischen Open und Closed Data mittels Authentifizierung.
-- Erstellen und verwalten einer Liste mit **allen** Parteien.
+- Erstellen und verwalten einer Liste mit **allen** Parteien. [#44](https://github.com/OKFNat/offenewahlen-nrw17/issues/44)
   - Inhalt soll kontinuierlich wachsen und sich komplettieren. Anfangen mit den aktuelle nötigen Parteien.
   - mit folgenden Attributen: 
     - Wikidata ID der Partei
