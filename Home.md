@@ -9,6 +9,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Oktober ab 17 Uhr versprochen bekommen haben, wollen wir die Daten nutzen und datenjournalistisch im Web eine interessante Geschichte aufbereiten. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
 
 ## Inhalt
+
 - [1. Daten importieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Daten-importieren)
 - [2. Daten ausliefern](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Daten-ausliefern)
 - [3. Daten visualisieren](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Daten-visualisieren)
@@ -19,6 +20,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 ## Mitmachen
 
+Wir suchen vor allem **Frontend-Developer (UX/UI)**, **Django-EntwicklerInnen** und **D3.js Coder**. Wenn du dich hier angesprochen fühlst und das Projekt gerne ehrenamtlich unterstützen willst, melde dich [hier](http://offenewahlen.at/kontakt). Wir freuen uns über jeden noch so kleinen Beitrag. Folgend ein paar Tätigkeiten wie man sich einbringen kann:
 - **Fehler melden**: Erstelle einfach ein [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues/new).
 - **Fehler beheben**: Schliesse eines der [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues).
 - **Web-Design / Grafik**: bei der Daten-Visualisierungen mithelfen, grafische Elemente gestalten oder sich bei Design und Layout einbringen.
