@@ -34,6 +34,14 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
 - Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
 
+## Team
+
+- Stefan Kasberger: Django-Backend, PM, Frontend UX/UI, Comms
+- Christopher Kittel: kümmert sich um Deployment auf Heroku
+- Flooh Perlot: Frontend
+- Harald Reisinger: Frontend
+- Tobias Schönberg: vor allem Django-Backend
+
 ## Ressourcen
 
 - [Materialien](https://github.com/OKFNat/offenewahlen-at): Logos, etc.
