@@ -86,6 +86,6 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 * [ ] Launch-Ablauf ausarbeiten und Setup aufsetzen: Stats, Viz, Computing und Waiting Screens
 * [ ] Test-Wahl durchführen: intern und BMI 
 * [ ] Dokumentation abschliessen
-* [ ] **Nationalratswahl 2017 am 15. Oktober 2017**
+* [ ] Nationalratswahl 2017 am 15. Oktober 2017
 
 Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
