@@ -70,7 +70,7 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 ## Plan
 
 **Projekt-Plan**
-1. Warte-Seite online stellen
+1. [x] Warte-Seite online stellen
 2. Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
 3. Datenimport entwickeln
 4. Vergangene Wahl importieren
