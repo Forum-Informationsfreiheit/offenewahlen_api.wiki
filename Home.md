@@ -70,16 +70,16 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 ## Plan
 
 **Projekt-Plan**
-1. [x] Warte-Seite online stellen
-2. Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
-3. Datenimport entwickeln
-4. Vergangene Wahl importieren
-5. Datenauslieferung entwickeln
-6. Story und Design für Frontend überlegen
-7. Visualisierung für Frontend entwickeln
-8. Stats-Dashboard für Qualitätssicherung entwickeln
-9. Launch-Ablauf ausarbeiten und und Setup aufsetzen
-10. Probe-Launch
-11. Dokumentation abschliessen
+* [x] Warte-Seite online stellen
+* [ ] Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
+* [ ] Datenimport Setup Basis-Daten
+* [ ] NRW13 Wahl importieren
+* [ ] Datenimport BMI: TXT und XML
+* [ ] Datenauslieferung an Client (JSON)
+* [ ] Story und Design für Frontend überlegen
+* [ ] Visualisierung für Frontend entwickeln
+* [ ] Launch-Ablauf ausarbeiten und Setup aufsetzen: Stats, Viz, Computing und Waiting Screens
+* [ ] Test-Wahl durchführen: intern und BMI 
+* [ ] Dokumentation abschliessen
 
 Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
