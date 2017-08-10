@@ -27,9 +27,9 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - **Wahlen**: die Story zur Visualisierung mit entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, Expertise einbringen.
 - **Übersetzungen**: wir wollen die App in möglichst vielen österr. Minderheitensprachen zur verfügung stellen.
 - **Dokumentation**: verbessern, übersetzen (zB Englisch), 
-- [Newsletter](http://offenewahlen.at/newsletter) abonnieren
+- **[Newsletter](http://offenewahlen.at/newsletter)** abonnieren
 - **Funding**: Wir suchen nach passenden Funding-Möglichkeiten, um das Projekt kontinuierlich weiter wachsen zu lassen und zu verbessern.
-- [Spenden](http://offenewahlen.at/spenden): Du kannst uns auch finanziell unterstützen, indem du eine kleine Spende da lässt. Das Geld wird Projekt-bezogen verwendet und dient zum Verbessern der verschiedenen Aktivitäten von Offene Wahlen Österreich - von der #NRW17-App über den Datenstandard bis hin zum Abhalten von Coding-Workshops.
+- **[Spenden](http://offenewahlen.at/spenden)**: Du kannst uns auch finanziell unterstützen, indem du eine kleine Spende da lässt. Das Geld wird Projekt-bezogen verwendet und dient zum Verbessern der verschiedenen Aktivitäten von Offene Wahlen Österreich - von der #NRW17-App über den Datenstandard bis hin zum Abhalten von Coding-Workshops.
 
 ## Kommunikation + Projekt-Abwicklung
 
