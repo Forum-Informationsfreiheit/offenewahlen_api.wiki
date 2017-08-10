@@ -19,18 +19,21 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 ## Mitmachen
 
-- [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) erstellen oder schliessen
-- Web-Design / Grafik: Daten-Visualisierungen mithelfen, grafische Elemente gestalten, Design und Layout, etc.
-- Web-Entwicklung: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
-- Wahlen: Story entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, 
-- Texte übersetzen
-- Dokumentation verbessern
+- **Fehler melden**: Erstelle einfach ein [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues/new).
+- **Fehler beheben**: Schliesse eines der [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues).
+- **Web-Design / Grafik**: bei der Daten-Visualisierungen mithelfen, grafische Elemente gestalten oder sich bei Design und Layout einbringen.
+- **Web-Entwicklung, UX/UI**: alles was mit klassicher Website-Entwicklung zu tun hat. Frontend UX/UI, HTML5/CSS3, JavaScript, jQuery, Bootstrap, etc.
+- **Django EntwicklerIn**: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
+- **Wahlen**: die Story zur Visualisierung mit entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, Expertise einbringen.
+- **Übersetzungen**: wir wollen die App in möglichst vielen österr. Minderheitensprachen zur verfügung stellen.
+- **Dokumentation**: verbessern, übersetzen (zB Englisch), 
 - [Newsletter](http://offenewahlen.at/newsletter) abonnieren
-- [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
+- **Funding**: Wir suchen nach passenden Funding-Möglichkeiten, um das Projekt kontinuierlich weiter wachsen zu lassen und zu verbessern.
+- [Spenden](http://offenewahlen.at/spenden): Du kannst uns auch finanziell unterstützen, indem du eine kleine Spende da lässt. Das Geld wird Projekt-bezogen verwendet und dient zum Verbessern der verschiedenen Aktivitäten von Offene Wahlen Österreich - von der #NRW17-App über den Datenstandard bis hin zum Abhalten von Coding-Workshops.
 
 ## Kommunikation + Projekt-Abwicklung
 
-- GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
+- **GitHub Wiki**: zentrale Wissensplattform rund um die Visualisierung zur NRW17
 - GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
 - Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
 
@@ -52,7 +55,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 ## Die Nationalratswahl 2017
 
-Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen Akteuren erst ab 17 Uhr zur Verfügung gestellt.
+Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen ausgewählten Akteuren zum ersten Mal erst ab 17 Uhr zur Verfügung gestellt. Wir sind mit dabei.
 
 Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nationalrats-Sitze aussenden.
 
@@ -81,5 +84,6 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 * [ ] Launch-Ablauf ausarbeiten und Setup aufsetzen: Stats, Viz, Computing und Waiting Screens
 * [ ] Test-Wahl durchführen: intern und BMI 
 * [ ] Dokumentation abschliessen
+* [ ] **Nationalratswahl 2017 am 15. Oktober 2017**
 
 Die konkreten Aktivitäten um den Plan umzusetzen sind als [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues) zu finden.
