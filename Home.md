@@ -20,7 +20,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 ## Mitmachen
 
-Wir suchen vor allem **Frontend-Developer (UX/UI)**, **Django-EntwicklerInnen** und **D3.js Coder**. Wenn du dich hier angesprochen fühlst und das Projekt gerne ehrenamtlich unterstützen willst, melde dich [hier](http://offenewahlen.at/kontakt). Wir freuen uns über jeden noch so kleinen Beitrag. Folgend ein paar Tätigkeiten wie man sich einbringen kann:
+Wir suchen vor allem **Frontend-Developer (UX/UI)**, **Django-EntwicklerInnen** und **D3.js Coder**, aber auch Menschen die gerne **Kommunikation** machen. Wenn du dich angesprochen fühlst und das Projekt gerne ehrenamtlich unterstützen mächtest, melde dich ganz einfach [hier](http://offenewahlen.at/kontakt). Wir freuen uns über jeden noch so kleinen Beitrag. Folgend ein paar Tätigkeiten wie man sich einbringen kann:
 - **Fehler melden**: Erstelle einfach ein [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues/new).
 - **Fehler beheben**: Schliesse eines der [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues).
 - **Web-Design / Grafik**: bei der Daten-Visualisierungen mithelfen, grafische Elemente gestalten oder sich bei Design und Layout einbringen.
