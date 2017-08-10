@@ -28,7 +28,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 - [Newsletter](http://offenewahlen.at/newsletter) abonnieren
 - [Spenden](http://offenewahlen.at/spenden) werden Projekt-bezogen verwendet und dienen zum Verbessern der verschiedenen Aktivitäten - von dieser App über den Datenstandard bis hin zu Coding-Workshops.
 
-## Kommunikation + PM
+## Kommunikation + Projekt-Abwicklung
 
 - GitHub Wiki: zentrale Wissensplattform rund um die Visualisierung zur NRW17
 - GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
@@ -57,18 +57,6 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 - 16.10. Auszählung der Briefwahl
 - 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
 - 14.11. Letzer Termin Konstitutierung des Nationalrates
-
-**Parteien**
-- SPÖ
-- ÖVP
-- FPÖ
-- Grüne
-- NEOS
-- Liste Pilz: ??
-- KPÖ / Junge Grüne: ??
-- Schnell: ??
-- Düringer: ??
-- Liste Anti-EU: ??
 
 ## Plan
 
