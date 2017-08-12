@@ -12,4 +12,4 @@
 
 ## Daten 
 
-siehe DATA.md.
+siehe [DATA.md](https://github.com/OKFNat/offenewahlen-nrw17/blob/master/DATA.md).
