@@ -20,7 +20,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 ## Mitmachen
 
-siehe [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
+siehe [README.md](https://github.com/OKFNat/offenewahlen-nrw17#mitmachen).
 
 ## Team
 
