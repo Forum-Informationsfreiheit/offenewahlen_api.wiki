@@ -20,24 +20,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 ## Mitmachen
 
-Wir suchen vor allem **Frontend-Developer (UX/UI)**, **Django-EntwicklerInnen** und **D3.js Coder**, aber auch Menschen die gerne **Kommunikation** machen. Wenn du dich angesprochen fühlst und das Projekt gerne ehrenamtlich unterstützen mächtest, melde dich ganz einfach [hier](http://offenewahlen.at/kontakt). Wir freuen uns über jeden noch so kleinen Beitrag. Folgend ein paar Tätigkeiten wie man sich einbringen kann:
-- **Fehler melden**: Erstelle einfach ein [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues/new).
-- **Fehler beheben**: Schliesse eines der [Issue](https://github.com/OKFNat/offenewahlen-nrw17/issues).
-- **Web-Design / Grafik**: bei der Daten-Visualisierungen mithelfen, grafische Elemente gestalten oder sich bei Design und Layout einbringen.
-- **Web-Entwicklung, UX/UI**: alles was mit klassicher Website-Entwicklung zu tun hat. Frontend UX/UI, HTML5/CSS3, JavaScript, jQuery, Bootstrap, etc.
-- **Django EntwicklerIn**: Django-Features implementieren, Datenbank-Abfragen schreiben, Datenimport-Scripts entwickeln,
-- **Wahlen**: die Story zur Visualisierung mit entwickeln, spannende Fragestellungen ausarbeiten, Dokumentation helfen, Expertise einbringen.
-- **Übersetzungen**: wir wollen die App in möglichst vielen österr. Minderheitensprachen zur verfügung stellen.
-- **Dokumentation**: verbessern, übersetzen (zB Englisch), 
-- **[Newsletter](http://offenewahlen.at/newsletter)** abonnieren
-- **Funding**: Wir suchen nach passenden Funding-Möglichkeiten, um das Projekt kontinuierlich weiter wachsen zu lassen und zu verbessern.
-- **[Spenden](http://offenewahlen.at/spenden)**: Du kannst uns auch finanziell unterstützen, indem du eine kleine Spende da lässt. Das Geld wird Projekt-bezogen verwendet und dient zum Verbessern der verschiedenen Aktivitäten von Offene Wahlen Österreich - von der #NRW17-App über den Datenstandard bis hin zum Abhalten von Coding-Workshops.
-
-## Kommunikation + Projekt-Abwicklung
-
-- **GitHub Wiki**: zentrale Wissensplattform rund um die Visualisierung zur NRW17
-- GitHub [Issues](https://github.com/OKFNat/offenewahlen-nrw17/issues): Tracken von Bugs und organisieren von Tasks.
-- Slack Channel: Kommunizieren. Bitte melden, wenn du zum Channel eingeladen werden möchtest ([Kontakt](http://offenewahlen.at/kontakt)).
+siehe [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
 
 ## Team
 
@@ -49,9 +32,9 @@ Wir suchen vor allem **Frontend-Developer (UX/UI)**, **Django-EntwicklerInnen** 
 
 ## Ressourcen
 
-- [Materialien](https://github.com/OKFNat/offenewahlen-at): Logos, etc.
-- [Wiki](https://github.com/OKFNat/offenewahlen-at/wiki): von Wahlrecht über Wahlforschung bis hin zu Open Data
-- [Website](http://offenewahlen.at/)
+die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
+
+Weitere Ressourcen:
 - [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
 - [Wikipedia: Liste der politischen Parteien in Österreich](https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_%C3%96sterreich)
 
