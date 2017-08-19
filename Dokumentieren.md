@@ -13,3 +13,46 @@
 ## Daten 
 
 siehe [DATA.md](https://github.com/OKFNat/offenewahlen-nrw17/blob/master/DATA.md).
+
+## Glossar
+
+**Klub**
+
+**Partei**
+
+
+**Wahl**
+
+**Liste**
+
+Eine Wahlliste (auch Parteiliste) enthält die Kandidaten eines gemeinsamen Wahlvorschlags in einer bestimmten Reihenfolge.
+
+**Gemeindekennzahl**
+
+
+**Wikidata ID**
+
+**Wahl-Station**
+
+**Wahl-Sprengel**
+
+**Mandat**
+
+**Regionalwahlkreis**
+
+**Wahlbehörde**
+
+**Bundesministerium für Inneres**
+
+BMI
+
+**JSON**
+
+**API**
+
+**TXT**
+
+**Open Data**
+
+**Unique Identifier**
+
