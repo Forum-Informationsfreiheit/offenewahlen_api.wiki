@@ -18,14 +18,19 @@ siehe [DATA.md](https://github.com/OKFNat/offenewahlen-nrw17/blob/master/DATA.md
 
 **Klub**
 
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
 **Partei**
 
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
 
 **Wahl**
 
 **Liste**
 
 Eine Wahlliste (auch Parteiliste) enthält die Kandidaten eines gemeinsamen Wahlvorschlags in einer bestimmten Reihenfolge.
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
 
 **Gemeindekennzahl**
 
