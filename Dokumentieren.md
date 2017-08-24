@@ -1,12 +1,13 @@
 ## Anforderungen
 
-- Doku zu Setup Prozess: Wie bringt man App selber zum Laufen?
-- Doku zu Datenmodellen
-- Doku zum Repository: Mitmachen, Projekt, 
-- Nennen der relevanten Ressourcen
-- Kommentieren des Codes: Funktionen, Code-Abschnitte
-- Wiki als Wissensammlung: Design, Ressourcen, Projekt-Management,
-- Issues für Tasks nutzen
+* Doku zu Setup Prozess: Wie bringt man App selber zum Laufen?
+* Doku zu Datenmodellen.
+  * Diagramm wo die Relationen zwischen den Tables einfach erkennbar sind
+* Doku zum Repository: Mitmachen, Projekt, 
+* Nennen der relevanten Ressourcen
+* Kommentieren des Codes: Funktionen, Code-Abschnitte
+* Wiki als Wissensammlung: Design, Ressourcen, Projekt-Management,
+* Issues für Tasks nutzen
 
 ## Validieren
 
