@@ -18,6 +18,8 @@
 
 siehe [DATA.md](https://github.com/OKFNat/offenewahlen-nrw17/blob/master/DATA.md).
 
+[Zeichnung](https://docs.google.com/drawings/d/13S5hheqQA5j5QTpuYwxhRAa7dUibvnCvPQbPAQbITtA/edit) zu Datenbank-Modell.
+
 ## Glossar
 
 **Klub**
