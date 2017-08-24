@@ -3,6 +3,9 @@
 * Doku zu Setup Prozess: Wie bringt man App selber zum Laufen?
 * Doku zu Datenmodellen.
   * Diagramm wo die Relationen zwischen den Tables einfach erkennbar sind
+  * Beispiel angeben
+  * Beschreiben der einzelnen Attribute
+  * Swagger und open API nutzen
 * Doku zum Repository: Mitmachen, Projekt, 
 * Nennen der relevanten Ressourcen
 * Kommentieren des Codes: Funktionen, Code-Abschnitte
