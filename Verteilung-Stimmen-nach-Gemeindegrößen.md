@@ -1,0 +1,1 @@
+Die Gemeinden in 5 Quantile nach Wahlberechtigten unterteilen und die Ergebnisse vergleichen.
