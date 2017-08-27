@@ -47,4 +47,7 @@ Die Gemeinden in 5 Quantile nach Wahlberechtigten unterteilen und die Ergebnisse
 
 Orte mit großer Abweichung von der Prognose. Wenn, dann auf eigener Unterseite, nicht aber am Frontend.
 
+## Mandate-Grafik
+
+Die Mandate können ohne Bezirksergebnisse (und damit ohne Wahlkarten) nicht korrekt berechnet werden - trotzdem darstellen? Gerade die Parlamentssicht ist nicht trivial, da die Leute "richtig" gesetzt werden müssten
 
