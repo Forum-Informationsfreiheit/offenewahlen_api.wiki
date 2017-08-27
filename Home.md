@@ -73,11 +73,11 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 
 **Projekt-Plan**
 * [x] Warte-Seite online stellen
-* [ ] Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
-* [ ] Datenimport Setup Basis-Daten
-* [ ] NRW13 Wahl importieren
-* [ ] Datenimport BMI: TXT und XML
-* [ ] Datenauslieferung an Client (JSON)
+* [x] Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
+* [x] Datenimport Setup Basis-Daten
+* [x] NRW13 Wahl importieren
+* [ ] Datenimport BMI: JSON
+* [x] Datenauslieferung an Client (JSON)
 * [ ] Story und Design für Frontend überlegen
 * [ ] Visualisierung für Frontend entwickeln
 * [ ] Launch-Ablauf ausarbeiten und Setup aufsetzen: Stats, Viz, Computing und Waiting Screens
