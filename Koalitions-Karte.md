@@ -1,1 +1,0 @@
-Mögliche Koalitionen durch schraffierte Flächen
