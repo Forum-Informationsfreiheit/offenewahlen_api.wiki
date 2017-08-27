@@ -17,6 +17,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 * [4. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Frontend)
   * [Design erarbeiten](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.1-Frontend-_-Design-erarbeiten)
   * [Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.2-Frontend-_-Visualisierungen-entwickeln)
+* [5. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Version-2.x)
 
 **GitHub Repo - Projects**
 1. **[Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)**
