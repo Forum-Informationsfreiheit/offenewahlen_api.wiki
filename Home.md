@@ -8,14 +8,28 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 
 Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Oktober ab 17 Uhr versprochen bekommen haben, wollen wir die Daten nutzen und datenjournalistisch im Web eine interessante Geschichte aufbereiten. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
 
-## Inhalt
+## Ressourcen
 
+**Wiki**
 * [1. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Projekt-Management)
 * [2. Backend - Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Backend-_-Data-Import)
 * [3. Backend - Data Delivery](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Backend-_-Data-Export)
 * [4. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Frontend)
   * [Design erarbeiten](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.1-Frontend-_-Design-erarbeiten)
   * [Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.2-Frontend-_-Visualisierungen-entwickeln)
+
+**GitHub Repo - Projects**
+1. **[Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)**
+2. **[Frontend](https://github.com/OKFNat/offenewahlen-nrw17/projects/1)**
+3. **[Projekt Koordination](https://github.com/OKFNat/offenewahlen-nrw17/projects/3)**
+4. **[Deployement](https://github.com/OKFNat/offenewahlen-nrw17/projects/4)**
+
+**GitHub Repo - Milestones**
+1. **[Alpha](https://github.com/OKFNat/offenewahlen-nrw17/milestone/5)**
+2. **[Interne Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/22)**
+3. **[BMI Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/25)**
+4. **[NRW17](https://github.com/OKFNat/offenewahlen-nrw17/milestone/24)**
+5. **[v2](https://github.com/OKFNat/offenewahlen-nrw17/milestone/26)**
 
 ## Mitmachen
 
