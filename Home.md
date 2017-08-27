@@ -13,6 +13,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 * [1. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Projekt-Management)
 * [2. Backend - Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Backend-_-Data-Import)
 * [3. Backend - Data Delivery](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Backend-_-Data-Export)
+* [4. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Frontend)
 
 ## Mitmachen
 
