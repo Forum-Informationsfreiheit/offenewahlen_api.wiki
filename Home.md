@@ -1,4 +1,4 @@
-Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
+Willkommen zum Wiki zu offenewahlen-nrw17 - einer Daten-Visualisierung der Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
 
 **[http://nrw17.offenewahlen.at](http://nrw17.offenewahlen.at)**
 
@@ -6,7 +6,7 @@ Willkommen zum Wiki zu offenewahlen-nrw17 - einer Web-Visualisierung für die Er
 
 ## Ziel
 
-Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Oktober ab 17 Uhr versprochen bekommen haben, wollen wir die Daten nutzen und datenjournalistisch im Web eine interessante Geschichte aufbereiten. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
+Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 17 Uhr vom Innenministeriums (BMI) zugesagt. Die Ergebnisse werden in verschiedenen Daten-Visualisierungen dargestellt. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
 
 ## Ressourcen
 
@@ -25,6 +25,7 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 2. **[Frontend](https://github.com/OKFNat/offenewahlen-nrw17/projects/1)**
 3. **[Projekt Koordination](https://github.com/OKFNat/offenewahlen-nrw17/projects/3)**
 4. **[Deployement](https://github.com/OKFNat/offenewahlen-nrw17/projects/4)**
+4. **[Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/projects/6)**
 
 **GitHub Repo - Milestones**
 1. **[Alpha](https://github.com/OKFNat/offenewahlen-nrw17/milestone/5)**
@@ -39,36 +40,38 @@ siehe [README.md](https://github.com/OKFNat/offenewahlen-nrw17#mitmachen).
 
 ## Team
 
-- Stefan Kasberger: Django-Backend, PM, Frontend UX/UI, Comms
-- Christopher Kittel: kümmert sich um Deployment auf Heroku
-- Flooh Perlot: Frontend
-- Harald Reisinger: Frontend
-- Tobias Schönberg: vor allem Django-Backend
+* Stefan Kasberger: Projekt-Koordination
+* Christopher Kittel: Deployment
+* Flooh Perlot: Frontend-Visualisierungen
+* Harald Reisinger: Frontend-Visualisierungen
+* Tobias Schönberg: Django-Backend
+* Michael Goldbeck: Story, Styling
+* Valentin Klammer: Frontend-Visualisierungen
 
 ## Ressourcen
 
 die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
 
 Weitere Ressourcen:
-- [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
-- [Wikipedia: Liste der politischen Parteien in Österreich](https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_%C3%96sterreich)
+* [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
+* [Wikipedia: Liste der politischen Parteien in Österreich](https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_%C3%96sterreich)
 
 ## Die Nationalratswahl 2017
 
-Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen ausgewählten Akteuren zum ersten Mal erst ab 17 Uhr zur Verfügung gestellt. Wir sind mit dabei.
+Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen ausgewählten Akteuren zum ersten Mal erst ab 17 Uhr zur Verfügung gestellt. Wir sind zum ersten Mal mit dabei.
 
-Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nationalrats-Sitze aussenden.
+Es treten 16 Listen an, welche die KandidatInnen für die 183 Nationalrats-Sitze entsenden.
 
 **Termine / Fristen**
-- 25.07. Sammeln der Unterstützungserklärungen bis 18. August
-- 18.08. Letzter Termin Landeswahlvorschläge
-- 28.08. Letzter Termin Bundeswahlvorschläge
-- 11.10. Letzter Termin Wahlkarten-Anträge schriftlich
-- 13.10. Letzter Termin Wahlkarten-Anträge persönlich
-- 15.10. Wahltag
-- 16.10. Auszählung der Briefwahl
-- 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
-- 14.11. Letzer Termin Konstitutierung des Nationalrates
+* 25.07. Sammeln der Unterstützungserklärungen bis 18. August
+* 18.08. Letzter Termin Landeswahlvorschläge
+* 28.08. Letzter Termin Bundeswahlvorschläge
+* 11.10. Letzter Termin Wahlkarten-Anträge schriftlich
+* 13.10. Letzter Termin Wahlkarten-Anträge persönlich
+* 15.10. Wahltag
+* 16.10. Auszählung der Briefwahl
+* 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
+* 14.11. Letzer Termin Konstitutierung des Nationalrates
 
 ## Plan
 
@@ -77,11 +80,13 @@ Es ist mit 10+ Parteien zu rechnen, welche die KandidatInnen für die 183 Nation
 * [x] Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
 * [x] Datenimport Setup Basis-Daten
 * [x] NRW13 Wahl importieren
-* [ ] Datenimport BMI: JSON
 * [x] Datenauslieferung an Client (JSON)
 * [ ] Story und Design für Frontend überlegen
-* [ ] Visualisierung für Frontend entwickeln
-* [ ] Launch-Ablauf ausarbeiten und Setup aufsetzen: Stats, Viz, Computing und Waiting Screens
+* [ ] Datenimport BMI: JSON
+* [ ] Visualisierungen für Frontend entwickeln
+* [ ] Kampagne für Launch erarbeiten 
+* [ ] Launching-Prozesse entwickeln
 * [ ] Test-Wahl durchführen: intern und BMI 
 * [ ] Dokumentation abschliessen
 * [ ] Nationalratswahl 2017 am 15. Oktober 2017
+* [ ] Dokumentation
