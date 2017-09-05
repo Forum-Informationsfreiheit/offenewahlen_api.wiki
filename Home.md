@@ -12,13 +12,13 @@ Da wir Zugang zu den Ergebnis-Daten des BMI bei der Nationalratswahl am 15. Okto
 
 **Wiki**
 * [1. Allgemein](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Allgemein)
-* [2. Backend - Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Backend-_-Data-Import)
-* [3. Backend - Data Delivery](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Backend-_-Data-Export)
-* [4. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Frontend)
-  * [Story und Design ausarbeiten](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.1-Story-und-Design-ausarbeiten)
-  * [Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.2-Visualisierungen-entwickeln)
-* [5. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-Projekt-Management)
-* [6. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Version-2.x)
+* [2.1 Backend - Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.1-Data-Import)
+* [2.2 Backend - Data Delivery](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.2-Data-Export)
+* [3. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Frontend)
+  * [3.1 Story und Design ausarbeiten](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.1-Story-und-Design-ausarbeiten)
+  * [3.2 Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.2-Visualisierungen-entwickeln)
+* [4. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-Projekt-Management)
+* [5. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/Version-2.x)
 
 **GitHub Repo - Projects**
 1. **[Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)**
