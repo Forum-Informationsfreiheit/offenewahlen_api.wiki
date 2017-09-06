@@ -13,8 +13,8 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 **Wiki**
 * [1. Allgemein](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Allgemein)
 * [2. Backend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Backend)
-* [2.1 Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.1-Data-Import)
-* [2.2 Data Export](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.2-Data-Export)
+  * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.1-Data-Import)
+  * [2.2 Data Export](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.2-Data-Export)
 * [3. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Frontend)
   * [3.1 Story und Design ausarbeiten](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.1-Story-und-Design-ausarbeiten)
   * [3.2 Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.2-Visualisierungen-entwickeln)
