@@ -1,6 +1,6 @@
-Willkommen zum Wiki zu offenewahlen-nrw17 - einer Daten-Visualisierung der Ergebnisse der Nationalratswahl 2017 am 15. Oktober.
+**Willkommen zum Wiki zur #NRW17-Visualisierung - einer Daten-Visualisierung der Ergebnisse der Nationalratswahl 2017 am 15. Oktober.**
 
-**[http://nrw17.offenewahlen.at](http://nrw17.offenewahlen.at)**
+**[https://nrw17.offenewahlen.at](http://nrw17.offenewahlen.at)**
 
 ![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
 
@@ -22,19 +22,19 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 * [5. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-Projekt-Management)
 * [6. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/6.-Version-2.x)
 
-**GitHub Repo - Projects**
-1. **[Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)**
-2. **[Frontend](https://github.com/OKFNat/offenewahlen-nrw17/projects/1)**
-3. **[Projekt Koordination](https://github.com/OKFNat/offenewahlen-nrw17/projects/3)**
-4. **[Deployement](https://github.com/OKFNat/offenewahlen-nrw17/projects/4)**
-4. **[Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/projects/6)**
+**Projects**
+1. [Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)
+2. [Frontend](https://github.com/OKFNat/offenewahlen-nrw17/projects/1)
+3. [Projekt Koordination](https://github.com/OKFNat/offenewahlen-nrw17/projects/3)
+4. [Deployement](https://github.com/OKFNat/offenewahlen-nrw17/projects/4)
+4. [Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/projects/6)
 
-**GitHub Repo - Milestones**
-1. **[Alpha](https://github.com/OKFNat/offenewahlen-nrw17/milestone/5)**
-2. **[Interne Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/22)**
-3. **[BMI Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/25)**
-4. **[NRW17](https://github.com/OKFNat/offenewahlen-nrw17/milestone/24)**
-5. **[v2](https://github.com/OKFNat/offenewahlen-nrw17/milestone/26)**
+**Milestones**
+1. [Alpha](https://github.com/OKFNat/offenewahlen-nrw17/milestone/5)
+2. [Interne Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/22)
+3. [BMI Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/25)
+4. [NRW17](https://github.com/OKFNat/offenewahlen-nrw17/milestone/24)
+5. [v2](https://github.com/OKFNat/offenewahlen-nrw17/milestone/26)
 
 ## Mitmachen
 
