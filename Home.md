@@ -90,6 +90,60 @@ Nähere Infos, wie du mitmachen kannst sind in der [README.md](https://github.co
 * Michael Goldbeck: Story, Styling
 * Valentin Klammer: Frontend-Visualisierungen
 
+## Dokumentieren
+
+### Daten 
+
+siehe [DATA.md](https://github.com/OKFNat/offenewahlen-nrw17/blob/master/DATA.md).
+
+[Zeichnung](https://docs.google.com/drawings/d/13S5hheqQA5j5QTpuYwxhRAa7dUibvnCvPQbPAQbITtA/edit) zu Datenbank-Modell.
+
+### Glossar
+
+**Klub**
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
+**Partei**
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
+**Wahl**
+
+**Liste**
+
+Eine Wahlliste (auch Parteiliste) enthält die Kandidaten eines gemeinsamen Wahlvorschlags in einer bestimmten Reihenfolge.
+
+https://www.parlament.gv.at/PAKT/AKT/SCHLTHEM/SCHLAG/J2013/2013_08_27_Parteien.shtml
+
+**Gemeindekennzahl**
+
+**Wikidata ID**
+
+**Wahl-Station**
+
+**Wahl-Sprengel**
+
+**Mandat**
+
+**Regionalwahlkreis**
+
+**Wahlbehörde**
+
+**Bundesministerium für Inneres**
+
+BMI
+
+**JSON**
+
+**API**
+
+**TXT**
+
+**Open Data**
+
+**Unique Identifier**
+
 ## Ressourcen
 
 die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
