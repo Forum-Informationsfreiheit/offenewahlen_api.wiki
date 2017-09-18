@@ -39,20 +39,6 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 4. [NRW17](https://github.com/OKFNat/offenewahlen-nrw17/milestone/24)
 5. [v2](https://github.com/OKFNat/offenewahlen-nrw17/milestone/26)
 
-## Mitmachen
-
-siehe [README.md](https://github.com/OKFNat/offenewahlen-nrw17#mitmachen).
-
-## Team
-
-* Stefan Kasberger: Projekt-Koordination
-* Christopher Kittel: Deployment
-* Flooh Perlot: Frontend-Visualisierungen
-* Harald Reisinger: Frontend-Visualisierungen
-* Tobias Schönberg: Django-Backend
-* Michael Goldbeck: Story, Styling
-* Valentin Klammer: Frontend-Visualisierungen
-
 ## Die Nationalratswahl 2017
 
 Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen ausgewählten Akteuren zum ersten Mal erst ab 17 Uhr zur Verfügung gestellt. Wir sind zum ersten Mal mit dabei.
@@ -60,6 +46,7 @@ Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen d
 Es treten 16 Listen an, welche die KandidatInnen für die 183 Nationalrats-Sitze entsenden.
 
 **Termine / Fristen**
+
 * 25.07. Sammeln der Unterstützungserklärungen bis 18. August
 * 18.08. Letzter Termin Landeswahlvorschläge
 * 28.08. Letzter Termin Bundeswahlvorschläge
@@ -73,6 +60,7 @@ Es treten 16 Listen an, welche die KandidatInnen für die 183 Nationalrats-Sitze
 ## Plan
 
 **Projekt-Plan**
+
 * [x] Warte-Seite online stellen
 * [x] Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
 * [x] Datenimport Setup Basis-Daten
@@ -87,6 +75,20 @@ Es treten 16 Listen an, welche die KandidatInnen für die 183 Nationalrats-Sitze
 * [ ] Dokumentation abschliessen
 * [ ] Nationalratswahl 2017 am 15. Oktober 2017
 * [ ] Dokumentation
+
+## Mitmachen
+
+Nähere Infos, wie du mitmachen kannst sind in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17#mitmachen) zu finden.
+
+**Team**
+
+* Stefan Kasberger: Projekt-Koordination
+* Christopher Kittel: Deployment
+* Flooh Perlot: Frontend-Visualisierungen
+* Harald Reisinger: Frontend-Visualisierungen
+* Tobias Schönberg: Django-Backend
+* Michael Goldbeck: Story, Styling
+* Valentin Klammer: Frontend-Visualisierungen
 
 ## Ressourcen
 
