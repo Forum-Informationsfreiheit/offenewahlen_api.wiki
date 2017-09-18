@@ -11,6 +11,7 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 ## Ressourcen
 
 **Wiki**
+
 * [1. Allgemein](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Allgemein)
 * [2. Backend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Backend)
   * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.1-Data-Import)
@@ -23,6 +24,7 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 * [6. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/6.-Version-2.x)
 
 **Projects**
+
 1. [Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)
 2. [Frontend](https://github.com/OKFNat/offenewahlen-nrw17/projects/1)
 3. [Projekt Koordination](https://github.com/OKFNat/offenewahlen-nrw17/projects/3)
@@ -30,6 +32,7 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 4. [Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/projects/6)
 
 **Milestones**
+
 1. [Alpha](https://github.com/OKFNat/offenewahlen-nrw17/milestone/5)
 2. [Interne Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/22)
 3. [BMI Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/25)
@@ -49,14 +52,6 @@ siehe [README.md](https://github.com/OKFNat/offenewahlen-nrw17#mitmachen).
 * Tobias Schönberg: Django-Backend
 * Michael Goldbeck: Story, Styling
 * Valentin Klammer: Frontend-Visualisierungen
-
-## Ressourcen
-
-die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
-
-Weitere Ressourcen:
-* [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
-* [Wikipedia: Liste der politischen Parteien in Österreich](https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_%C3%96sterreich)
 
 ## Die Nationalratswahl 2017
 
@@ -92,3 +87,11 @@ Es treten 16 Listen an, welche die KandidatInnen für die 183 Nationalrats-Sitze
 * [ ] Dokumentation abschliessen
 * [ ] Nationalratswahl 2017 am 15. Oktober 2017
 * [ ] Dokumentation
+
+## Ressourcen
+
+die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
+
+Weitere Ressourcen:
+* [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
+* [Wikipedia: Liste der politischen Parteien in Österreich](https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_%C3%96sterreich)
