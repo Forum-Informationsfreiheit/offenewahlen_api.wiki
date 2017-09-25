@@ -144,6 +144,10 @@ BMI
 
 **Unique Identifier**
 
+**Briefwahl**
+
+Wahlkarte per Post
+
 ## Ressourcen
 
 die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
