@@ -22,6 +22,7 @@ Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 1
 * [4. Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Kampagne)
 * [5. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-Projekt-Management)
 * [6. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/6.-Version-2.x)
+* [7. Deployment](https://github.com/OKFNat/offenewahlen-nrw17/wiki/7.-Deployment)
 
 **Projects**
 
