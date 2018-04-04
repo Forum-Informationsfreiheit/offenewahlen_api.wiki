@@ -1,44 +1,44 @@
-**Willkommen zum Wiki zur #NRW17-Visualisierung - einer Daten-Visualisierung der Ergebnisse der Nationalratswahl 2017 am 15. Oktober.**
+**Willkommen zum Wiki zur Open Election Data API**
 
-**[https://nrw17.offenewahlen.at](http://nrw17.offenewahlen.at)**
+**[https://offenewahlen.at](http://offenewahlen.at)**
 
 ![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
 
 ## Ziel
 
-Uns wurde der Zugang zu den Ergebnissen der Nationalratswahl am 15. Oktober ab 17 Uhr vom Innenministeriums (BMI) zugesagt. Die Ergebnisse werden in verschiedenen Daten-Visualisierungen dargestellt. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt, die Visualisierungen am Frontend werden mit D3.js erzeugt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
+Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
 
 ## Ressourcen
 
 **Wiki**
 
-* [1. Allgemein](https://github.com/OKFNat/offenewahlen-nrw17/wiki/1.-Allgemein)
-* [2. Backend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.-Backend)
-  * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.1-Data-Import)
-  * [2.2 Data Export](https://github.com/OKFNat/offenewahlen-nrw17/wiki/2.2-Data-Export)
-* [3. Frontend](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.-Frontend)
-  * [3.1 Story und Design ausarbeiten](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.1-Story-und-Design-ausarbeiten)
-  * [3.2 Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-nrw17/wiki/3.2-Visualisierungen-entwickeln)
-* [4. Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/wiki/4.-Kampagne)
-* [5. Projekt Management](https://github.com/OKFNat/offenewahlen-nrw17/wiki/5.-Projekt-Management)
-* [6. Version 2.x](https://github.com/OKFNat/offenewahlen-nrw17/wiki/6.-Version-2.x)
-* [7. Deployment](https://github.com/OKFNat/offenewahlen-nrw17/wiki/7.-Deployment)
+* [1. Allgemein](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Allgemein)
+* [2. Backend](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Backend)
+  * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/2.1-Data-Import)
+  * [2.2 Data Export](https://github.com/OKFNat/offenewahlen-api/wiki/2.2-Data-Export)
+* [3. Frontend](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Frontend)
+  * [3.1 Story und Design ausarbeiten](https://github.com/OKFNat/offenewahlen-api/wiki/3.1-Story-und-Design-ausarbeiten)
+  * [3.2 Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-api/wiki/3.2-Visualisierungen-entwickeln)
+* [4. Kampagne](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Kampagne)
+* [5. Projekt Management](https://github.com/OKFNat/offenewahlen-api/wiki/5.-Projekt-Management)
+* [6. Version 2.x](https://github.com/OKFNat/offenewahlen-api/wiki/6.-Version-2.x)
+* [7. Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/7.-Deployment)
 
 **Projects**
 
-1. [Backend](https://github.com/OKFNat/offenewahlen-nrw17/projects/2)
-2. [Frontend](https://github.com/OKFNat/offenewahlen-nrw17/projects/1)
-3. [Projekt Koordination](https://github.com/OKFNat/offenewahlen-nrw17/projects/3)
-4. [Deployement](https://github.com/OKFNat/offenewahlen-nrw17/projects/4)
-4. [Kampagne](https://github.com/OKFNat/offenewahlen-nrw17/projects/6)
+1. [Backend](https://github.com/OKFNat/offenewahlen-api/projects/2)
+2. [Frontend](https://github.com/OKFNat/offenewahlen-api/projects/1)
+3. [Projekt Koordination](https://github.com/OKFNat/offenewahlen-api/projects/3)
+4. [Deployement](https://github.com/OKFNat/offenewahlen-api/projects/4)
+4. [Kampagne](https://github.com/OKFNat/offenewahlen-api/projects/6)
 
 **Milestones**
 
-1. [Alpha](https://github.com/OKFNat/offenewahlen-nrw17/milestone/5)
-2. [Interne Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/22)
-3. [BMI Testwahl](https://github.com/OKFNat/offenewahlen-nrw17/milestone/25)
-4. [NRW17](https://github.com/OKFNat/offenewahlen-nrw17/milestone/24)
-5. [v2](https://github.com/OKFNat/offenewahlen-nrw17/milestone/26)
+1. [Alpha](https://github.com/OKFNat/offenewahlen-api/milestone/5)
+2. [Interne Testwahl](https://github.com/OKFNat/offenewahlen-api/milestone/22)
+3. [BMI Testwahl](https://github.com/OKFNat/offenewahlen-api/milestone/25)
+4. [NRW17](https://github.com/OKFNat/offenewahlen-api/milestone/24)
+5. [v2](https://github.com/OKFNat/offenewahlen-api/milestone/26)
 
 ## Die Nationalratswahl 2017
 
@@ -95,13 +95,13 @@ Nähere Infos, wie du mitmachen kannst sind in der [README.md](https://github.co
 
 ### Daten 
 
-siehe [DATA.md](https://github.com/OKFNat/offenewahlen-nrw17/blob/master/DATA.md).
+siehe [DATA.md](https://github.com/OKFNat/offenewahlen-api/blob/master/DATA.md).
 
 [Zeichnung](https://docs.google.com/drawings/d/13S5hheqQA5j5QTpuYwxhRAa7dUibvnCvPQbPAQbITtA/edit) zu Datenbank-Modell.
 
 ## Ressourcen
 
-die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17).
+die meisten Ressourcen findest du in der [README.md](https://github.com/OKFNat/offenewahlen-api).
 
 Weitere Ressourcen:
 * [BMI - Nationalratswahlen](http://www.bmi.gv.at/cms/BMI_wahlen/nationalrat/kandidatur.aspx)
