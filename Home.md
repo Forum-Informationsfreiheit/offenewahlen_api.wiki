@@ -16,13 +16,10 @@ Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. 
 * [2. Backend](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Backend)
   * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/2.1-Data-Import)
   * [2.2 Data Export](https://github.com/OKFNat/offenewahlen-api/wiki/2.2-Data-Export)
-* [3. Frontend](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Frontend)
-  * [3.1 Story und Design ausarbeiten](https://github.com/OKFNat/offenewahlen-api/wiki/3.1-Story-und-Design-ausarbeiten)
-  * [3.2 Visualisierungen entwickeln](https://github.com/OKFNat/offenewahlen-api/wiki/3.2-Visualisierungen-entwickeln)
-* [4. Kampagne](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Kampagne)
-* [5. Projekt Management](https://github.com/OKFNat/offenewahlen-api/wiki/5.-Projekt-Management)
-* [6. Version 2.x](https://github.com/OKFNat/offenewahlen-api/wiki/6.-Version-2.x)
-* [7. Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/7.-Deployment)
+* [3. Kampagne](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Kampagne)
+* [4. Projekt Management](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Projekt-Management)
+* [5. Version 2.x](https://github.com/OKFNat/offenewahlen-api/wiki/5.-Version-2.x)
+* [6. Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/6.-Deployment)
 
 **Projects**
 
