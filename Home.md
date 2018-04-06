@@ -22,7 +22,8 @@ Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. 
 
 **Projects**
 
-* [Development](https://github.com/OKFNat/offenewahlen-api/projects/2)
+* [Backend](https://github.com/OKFNat/offenewahlen-api/projects/2)
+* [Frontend](https://github.com/OKFNat/offenewahlen-api/projects/11)
 * [Deployment](https://github.com/OKFNat/offenewahlen-api/projects/4)
 * [Documentation](https://github.com/OKFNat/offenewahlen-api/projects/10)
 * [Translation](https://github.com/OKFNat/offenewahlen-api/projects/7)
