@@ -12,22 +12,23 @@ Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. 
 
 **Wiki**
 
-* [1. Allgemein](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Allgemein)
+* [1. General](https://github.com/OKFNat/offenewahlen-api/wiki/1.-General)
 * [2. Backend](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Backend)
   * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/2.1-Data-Import)
   * [2.2 Data Export](https://github.com/OKFNat/offenewahlen-api/wiki/2.2-Data-Export)
-* [3. Kampagne](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Kampagne)
-* [4. Projekt Management](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Projekt-Management)
-* [5. Version 2.x](https://github.com/OKFNat/offenewahlen-api/wiki/5.-Version-2.x)
-* [6. Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/6.-Deployment)
+  * [2.3 Deployment]()
+* [3. Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Documentation
+* [4. Project Management](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Project-Management)
 
 **Projects**
 
-1. [Backend](https://github.com/OKFNat/offenewahlen-api/projects/2)
-2. [Frontend](https://github.com/OKFNat/offenewahlen-api/projects/1)
-3. [Projekt Koordination](https://github.com/OKFNat/offenewahlen-api/projects/3)
-4. [Deployement](https://github.com/OKFNat/offenewahlen-api/projects/4)
-4. [Kampagne](https://github.com/OKFNat/offenewahlen-api/projects/6)
+* [Development](https://github.com/OKFNat/offenewahlen-api/projects/2)
+* [Deployment](https://github.com/OKFNat/offenewahlen-api/projects/4)
+* [Documentation](https://github.com/OKFNat/offenewahlen-api/projects/10)
+* [Translation](https://github.com/OKFNat/offenewahlen-api/projects/7)
+* [Release Management](https://github.com/OKFNat/offenewahlen-api/projects/8)
+* [Issue Management](https://github.com/OKFNat/offenewahlen-api/projects/9)
+* [Project Management](https://github.com/OKFNat/offenewahlen-api/projects/3)
 
 **Milestones**
 
@@ -36,43 +37,6 @@ Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. 
 * [v0.4](https://github.com/OKFNat/offenewahlen-api/milestone/30)
 * [v0.5](https://github.com/OKFNat/offenewahlen-api/milestone/27)
 * [v0.6](https://github.com/OKFNat/offenewahlen-api/milestone/31)
-
-## Die Nationalratswahl 2017
-
-Die Nationalratswahl 2017 findet am 15. Oktober statt. Nach den Beanstandungen des VGH, werden dieses Mal die Ergebnisse allen Medien und einzelnen ausgewählten Akteuren zum ersten Mal erst ab 17 Uhr zur Verfügung gestellt. Wir sind zum ersten Mal mit dabei.
-
-Es treten 16 Listen an, welche die KandidatInnen für die 183 Nationalrats-Sitze entsenden.
-
-**Termine / Fristen**
-
-* 25.07. Sammeln der Unterstützungserklärungen bis 18. August
-* 18.08. Letzter Termin Landeswahlvorschläge
-* 28.08. Letzter Termin Bundeswahlvorschläge
-* 11.10. Letzter Termin Wahlkarten-Anträge schriftlich
-* 13.10. Letzter Termin Wahlkarten-Anträge persönlich
-* 15.10. Wahltag
-* 16.10. Auszählung der Briefwahl
-* 16-10. Auszählung Wahlkarten aus aus fremden Wahlkreisen - endgültiges Wahlergebnis
-* 14.11. Letzer Termin Konstitutierung des Nationalrates
-
-## Plan
-
-**Projekt-Plan**
-
-* [x] Warte-Seite online stellen
-* [x] Menschen einladen: DesignerIn, Django-EntwicklerInnen, DatenjournalistInnen, Wahl-Nerds, Studierende, uvm. auf Mailingliste, Newsletter, Social Media, etc. einladen.
-* [x] Datenimport Setup Basis-Daten
-* [x] NRW13 Wahl importieren
-* [x] Datenauslieferung an Client (JSON)
-* [ ] Story und Design für Frontend überlegen
-* [ ] Datenimport BMI: JSON
-* [ ] Visualisierungen für Frontend entwickeln
-* [ ] Kampagne für Launch erarbeiten 
-* [ ] Launching-Prozesse entwickeln
-* [ ] Test-Wahl durchführen: intern und BMI 
-* [ ] Dokumentation abschliessen
-* [ ] Nationalratswahl 2017 am 15. Oktober 2017
-* [ ] Dokumentation
 
 ## Mitmachen
 
