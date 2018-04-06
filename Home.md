@@ -15,6 +15,9 @@ Das zentrale Ziel der API ist, die historischen und offenen Daten von Wahlen all
 * Vorteile von Open Data sichtbar machen und kommunizieren
 * Aufmerksamkeit für unsere Forderungen
 * Newsletter-Abos erzeugen
+* möglichst viele der historischen Daten via restful API als Open Data zugänglich machen
+* Unique Identifier für die Datenpunkte definieren
+* zu einem Open Source Projekt umwandeln: saubere Release-Planung, Kommunikation und Entwicklungs-Abläufe
 
 **Target Audience**
 
