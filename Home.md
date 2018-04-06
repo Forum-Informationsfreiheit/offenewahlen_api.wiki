@@ -31,11 +31,11 @@ Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. 
 
 **Milestones**
 
-1. [Alpha](https://github.com/OKFNat/offenewahlen-api/milestone/5)
-2. [Interne Testwahl](https://github.com/OKFNat/offenewahlen-api/milestone/22)
-3. [BMI Testwahl](https://github.com/OKFNat/offenewahlen-api/milestone/25)
-4. [NRW17](https://github.com/OKFNat/offenewahlen-api/milestone/24)
-5. [v2](https://github.com/OKFNat/offenewahlen-api/milestone/26)
+* [v0.2](https://github.com/OKFNat/offenewahlen-api/milestone/28)
+* [v0.3](https://github.com/OKFNat/offenewahlen-api/milestone/29)
+* [v0.4](https://github.com/OKFNat/offenewahlen-api/milestone/30)
+* [v0.5](https://github.com/OKFNat/offenewahlen-api/milestone/27)
+* [v0.6](https://github.com/OKFNat/offenewahlen-api/milestone/31)
 
 ## Die Nationalratswahl 2017
 
