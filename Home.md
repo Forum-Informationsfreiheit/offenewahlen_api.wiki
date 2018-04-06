@@ -29,13 +29,14 @@ Das zentrale Ziel der API ist, die historischen und offenen Daten von Wahlen all
 
 **Wiki**
 
-* [1. General](https://github.com/OKFNat/offenewahlen-api/wiki/1.-General)
-* [2. Backend](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Backend)
-  * [2.1 Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/2.1-Data-Import)
-  * [2.2 Data Export](https://github.com/OKFNat/offenewahlen-api/wiki/2.2-Data-Export)
-  * [2.3 Deployment]()
-* [3. Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Documentation)
-* [4. Project Management](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Project-Management)
+* [1. Application](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Application)
+  * [1.1 Database](https://github.com/OKFNat/offenewahlen-api/wiki/1.1-Database)
+  * [1.2 Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/1.2-Data-Import)
+  * [1.3 API](https://github.com/OKFNat/offenewahlen-api/wiki/1.3-API)
+  * [1.4 Frontent](https://github.com/OKFNat/offenewahlen-api/wiki/1.4-Frontend)
+  * [1.5 Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/1.5-Deployment)
+* [2. Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Documentation)
+* [3. Project](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Project)
 
 **Projects**
 
