@@ -8,11 +8,9 @@
 
 Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
 
-## Ziel
-
 Das zentrale Ziel der API ist, die historischen und offenen Daten von Wahlen allen in einer standardisierten RESTful API anzubieten.
 
-* **Aufmerksamkeit für das Projekt #OffeneWahlenAT erzeugen**
+* Aufmerksamkeit für das Projekt #OffeneWahlenAT erzeugen
 * Transparenz auf detailierter Ebene im Wahlprozess ermöglichen
 * Vorteile von Open Data sichtbar machen und kommunizieren
 * Aufmerksamkeit für unsere Forderungen
@@ -61,16 +59,6 @@ Das zentrale Ziel der API ist, die historischen und offenen Daten von Wahlen all
 ## Mitmachen
 
 Nähere Infos, wie du mitmachen kannst sind in der [README.md](https://github.com/OKFNat/offenewahlen-nrw17#mitmachen) zu finden.
-
-**Team**
-
-* Stefan Kasberger: Projekt-Koordination
-* Christopher Kittel: Deployment
-* Flooh Perlot: Frontend-Visualisierungen
-* Harald Reisinger: Frontend-Visualisierungen
-* Tobias Schönberg: Django-Backend
-* Michael Goldbeck: Story, Styling
-* Valentin Klammer: Frontend-Visualisierungen
 
 ## Dokumentieren
 
