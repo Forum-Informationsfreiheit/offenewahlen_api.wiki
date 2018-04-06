@@ -1,4 +1,4 @@
-**Willkommen zum Wiki zur Open Election Data API**
+**Welcome to the Offene Wahlen API Wiki!**
 
 **[https://offenewahlen.at](http://offenewahlen.at)**
 
