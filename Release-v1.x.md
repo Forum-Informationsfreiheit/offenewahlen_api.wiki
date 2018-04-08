@@ -17,6 +17,10 @@
 
 ### Connect with MeineAbgeordneten
 
+### Crowdsource base data
+
+https://github.com/OKFNat/offenewahlen-api/issues/44
+
 ### Echtzeit Visualisierungen
 
 * Import-Check Dashboard https://github.com/OKFNat/offenewahlen-api/issues/151
