@@ -17,6 +17,49 @@
 
 ### Connect with MeineAbgeordneten
 
+### Echtzeit Visualisierungen
+
+* Import-Check Dashboard https://github.com/OKFNat/offenewahlen-api/issues/151
+* https://github.com/OKFNat/offenewahlen-api/issues/29
+* https://github.com/OKFNat/offenewahlen-api/issues/131
+* https://github.com/OKFNat/offenewahlen-api/issues/72
+* https://github.com/OKFNat/offenewahlen-api/issues/28
+* https://github.com/OKFNat/offenewahlen-api/issues/90
+* https://github.com/OKFNat/offenewahlen-api/issues/149
+* https://github.com/OKFNat/offenewahlen-api/issues/182
+* https://github.com/OKFNat/offenewahlen-api/issues/102
+* https://github.com/OKFNat/offenewahlen-api/issues/110
+* https://github.com/OKFNat/offenewahlen-api/issues/10
+* https://github.com/OKFNat/offenewahlen-api/issues/189
+* https://github.com/OKFNat/offenewahlen-api/issues/25
+* https://github.com/OKFNat/offenewahlen-api/issues/41
+* https://github.com/OKFNat/offenewahlen-api/issues/70
+* https://github.com/OKFNat/offenewahlen-api/issues/69
+* [ ] Konzept für Kampagne ausarbeiten ([#180](https://github.com/OKFNat/offenewahlen-nrw17/issues/180))
+* [ ] Nach der Wahl einen Webcast organisieren
+* MultiplikatorInnen: davor (2-3 Wochen) kontaktieren, damit sie am Wahlabend etwas teilen
+* Blog Post, Tweets, Facebook Posts, Email, Newsletter für Launch vorbereiten
+* Facebook Realtime zu Launch machen?
+* Tease Visualisierungen: die Tage davor einen Teaser zu den zu erwartenden Visualisierungen aussenden, um Interesse zu wecken.
+* Launch
+  * nicht zu viel trara
+  * relevante Akteure gezielt ansprechen
+  * bestehende Community aktivieren
+  * auch im Ausland bewerben: OK-DE, WM-DE, C3 Berlin, Zeitungen, auch englischsprachiger Raum
+* Test-Wahl
+  * Test-Datensatz BMI erstellen
+  * Test-Wahl BMI durchführen
+  * Test Import durchführen
+  * umstellen auf ELECTION_config.json
+  * nicht-municipalities auch in datenbank speichern
+  * sollen die schritte ausgeführt werden und feler in log geschrieben werden, oder der ablauf unterbrochen und ein error geworfen werden?
+    * anzahl gemeinden die nicht gefunden
+    * liste an gemeinden die nicht gefunden wurden
+    * summen falsch
+    * zeitstempel nicht aufsteigend
+    * partei fehlt (gibt es so etwas?)
+* https://github.com/OKFNat/offenewahlen-api/issues/225
+
 ### Connect with Offenes Parlament
 
 ### Caching
