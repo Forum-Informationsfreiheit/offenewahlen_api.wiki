@@ -59,6 +59,7 @@
     * zeitstempel nicht aufsteigend
     * partei fehlt (gibt es so etwas?)
 * https://github.com/OKFNat/offenewahlen-api/issues/225
+* View Koalitionsabkommen
 
 ### Connect with Offenes Parlament
 
