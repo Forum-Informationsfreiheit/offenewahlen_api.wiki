@@ -50,6 +50,10 @@ Proximate release date: 2018
   * describe clearly and thouroughly how to set up the software and how to run some diagnostic test if the installation worked and the software runs properly. Do this right on top.
   * give a tutorial style example of how to do a common task
   * tell clearly, how much technical expertise is expected from her/him
+  * research: 
+    * [LibreOffice Development](https://wiki.documentfoundation.org/Development)
+    * [Subversion Community Guide](https://subversion.apache.org/docs/community-guide/)
+    * Apache Software Foundation [governance documents](https://www.apache.org/foundation/how-it-works.html) and [voting](https://www.apache.org/foundation/voting.html).
 * add piwik http://piwikapi.readthedocs.io/en/latest/index.html
 * get Zenodo DOI and add badge
 * add FAQ: FAQ.md?
