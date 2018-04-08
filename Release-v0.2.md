@@ -21,6 +21,7 @@ Proximate release date: 2018
 
 * develop data pipeline and model: sketches of data processing, define relations and attributes, document datamodel and pipeline, 
   * define unique IDs for entities: e. g. e000001 for first election. fixed char-length, fixed prefix for all relevant entities: elections, candidates, lists, Wahlsprengel, Wahlkreis, district, municipality, state, party, 
+  * Die Einträge in PollingStation() auch einer oder mehreren Wahlen zuordnen. So sollten die zur jeweiligen Wahl gültigen räumlichen Einheiten erhalten und rückwirkend genutzt werden können. Im Idealfall sollte man auch die Geometrie so versionieren. [#176](https://github.com/OKFNat/offenewahlen-api/issues/176)
 * write ORM model from data model
 * create rudimentary homepage
   * content: open data and open source, owner, logo, title, 
@@ -53,6 +54,7 @@ Proximate release date: 2018
 * get Zenodo DOI and add badge
 * add FAQ: FAQ.md?
 * add [Imposter Syndrom Disclaimer](https://github.com/adriennefriend/imposter-syndrome-disclaimer)
+* create list with municipal id's, which are not municipalities [#175](Liste mit Gemeindekennzahlen die keine Gemeinden sind sammeln)
 
 ### Improvements
 
