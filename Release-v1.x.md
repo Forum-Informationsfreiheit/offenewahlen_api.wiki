@@ -69,6 +69,9 @@ https://github.com/OKFNat/offenewahlen-api/issues/44
 
 ### Caching
 
+* [Memcached installieren](https://djangosteps.wordpress.com/2013/07/03/setup-memcache-for-django-in-a-development-environment/): beste, schnellste und einfachste Lösung fürs Caching bei Django. 
+* Regelmässiges Neustarten des Python Prozesse via CRON-Job um Aufhängen zu vermeiden.
+
 ### Vorzugsstimmen
 
 * Vorzugsstimmen hinzufügen
