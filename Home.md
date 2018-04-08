@@ -4,6 +4,8 @@
 
 ![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
 
+To find out about activities of Offene Wahlen AT besides the Open Election Data API, please visit our [website](http://offenewahlen.at/) and our [offenewahlen-at GitHub repo](https://github.com/OKFNat/offenewahlen-at).
+
 ## Goal
 
 Eine Open Data API mit sämtlichen historischen Wahlergebnisen aus Österreich. Technisch wird dazu eine Django-App mit postgresql-Datenbank auf Heroku aufgesetzt. Wichtig ist dabei natürlich der Open-Aspekt: Die App ist Open-Source ([MIT Lizenz](https://opensource.org/licenses/MIT)), soll kontinuierlich verbessert werden und in Zukunft die Ausgangsbasis für diverse Analysen und Visualisierungen zu den kommenden Wahlen dienen.
