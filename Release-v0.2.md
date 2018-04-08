@@ -26,6 +26,8 @@ Proximate release date: 2018
   * content: open data and open source, owner, logo, title, 
   * link: github repo, 
   * newsletter form
+  * impressum
+  * data protection declaration
 * developer guidelines (Status should always reflect reality. It's better when the software is more stable then expected than the other way around)
   * pointers to forums for interaction with other developers.
   * write bug reporting instructions
