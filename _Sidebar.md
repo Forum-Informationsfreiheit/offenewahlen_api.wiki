@@ -8,4 +8,4 @@
   * [Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/1.5-Deployment)
 * [Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Documentation)
 * [Project](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Project)
-* [Releases](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Releases) ([next](https://github.com/OKFNat/offenewahlen-api/wiki/4.1-v0.2))
+* [Releases](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Releases) ([next v0.2](https://github.com/OKFNat/offenewahlen-api/wiki/Release-v0.2))
