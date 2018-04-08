@@ -15,6 +15,12 @@ Proximate release date: 2018
   * http://www.django-rest-framework.org/
   * https://djangopackages.org/packages/p/django-rest-pandas/
   * Tests
+    * Sind alle Endpoints erreichbar?
+    * Enthalten die Endpoints die erwarteten Daten?
+    * Funktioniert das Caching der Daten wie erwartet?
+    * Stimmen die Header?
+    * Ist CORS aktiviert?
+    * Werden die Daten an den Client in komprimierter Form versendet?
   * update data model
   * Meta-File: Kürzel, Farbe,
 * create Open API 3.0 Documentation
