@@ -1,5 +1,7 @@
 **Welcome to the Offene Wahlen API Wiki!**
 
+Offene Wahlen API is a restful JSON API, where we offer all available Austrian election results as open data - openly and machine readable for free.
+
 **[https://offenewahlen.at](http://offenewahlen.at)**
 
 ![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
