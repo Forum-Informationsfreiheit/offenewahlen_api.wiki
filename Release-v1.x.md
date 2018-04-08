@@ -8,6 +8,10 @@
 
 ## Features
 
+### https
+
+* [How to Setup a SSL Certificate on Nginx](https://simpleisbetterthancomplex.com/tutorial/2016/05/11/how-to-setup-ssl-certificate-on-nginx-for-django-application.html)
+
 ### Data enrichment
 
 * Datenimport von BMI
