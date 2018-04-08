@@ -12,8 +12,8 @@ Proximate release date: 2018
 * define [testing workflow](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Application#testing)
 * write ANNOUNCEMENT-v0.2.md
 * define url structure of wikis and link from the repos to the proper pages.
-* [project]()
-* [website](https://github.com/OKFNat/offenewahlen-website/milestone/1)
+* [project](https://github.com/OKFNat/offenewahlen-at/wiki/Releases#api-v02)
+* [website](https://github.com/OKFNat/offenewahlen-website/wiki/Releases#api-v02)
 
 ## Release
 
