@@ -29,4 +29,5 @@ Proximate release date: 2018
 
 ### Bugs
 
+* [#173](https://github.com/OKFNat/offenewahlen-api/issues/173)
 
