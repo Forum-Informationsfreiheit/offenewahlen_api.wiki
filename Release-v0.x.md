@@ -8,6 +8,10 @@ Decide, if Feature should be in the first release 1.0 or forward it to 2.0 (impl
 
 * JSON Schema für die diversen Files definieren.
 
+### ansible
+
+Production ready ansible version.
+
 ### Docker
 
 * App als Docker Container ausliefern
