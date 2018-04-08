@@ -12,6 +12,11 @@ Decide, if Feature should be in the first release 1.0 or forward it to 2.0 (impl
 
 Production ready ansible version.
 
+https://github.com/okfde/fragdenstaat.de-ansible
+Ansible to deploy FragDenStaat.de - a Django app with Postgres database, ElasticSearch search engine, Celery+RabbitMQ background queue and a full email server with postfix and dovecot on Ubuntu Xenial.
+
+https://github.com/jcalazan/ansible-django-stack
+
 ### Docker
 
 * App als Docker Container ausliefern
