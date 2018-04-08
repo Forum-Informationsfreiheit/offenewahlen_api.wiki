@@ -6,6 +6,7 @@ Proximate release date: 2018
 
 * is there a pre-release tag ( -> alpha) right?
 * work out [announcement procedure](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Releases#procedure)
+* define naming convention of release
 * setup social norms
   * create and communicate code of conduct
   * communicate code review
