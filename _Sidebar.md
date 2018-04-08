@@ -1,11 +1,14 @@
 [Home](https://github.com/OKFNat/offenewahlen-api/wiki)
-1. [Application](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Application)
-  1.1 [Database](https://github.com/OKFNat/offenewahlen-api/wiki/1.1-Database)
-  1.2 [Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/1.2-Data-Import)
-  1.3 [API](https://github.com/OKFNat/offenewahlen-api/wiki/1.3-API)
-  1.4 [Frontend](https://github.com/OKFNat/offenewahlen-api/wiki/1.4-Frontend)
-  1.5 [Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/1.5-Deployment)
-2. [Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Documentation)
-3. [Project](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Project)
-4. [Releases](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Releases)
-  * [Next Release](https://github.com/OKFNat/offenewahlen-api/wiki/4.1-v0.2)
+
+[Application](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Application)
+* [Database](https://github.com/OKFNat/offenewahlen-api/wiki/1.1-Database)
+* [Data Import](https://github.com/OKFNat/offenewahlen-api/wiki/1.2-Data-Import)
+* [API](https://github.com/OKFNat/offenewahlen-api/wiki/1.3-API)
+* [Frontend](https://github.com/OKFNat/offenewahlen-api/wiki/1.4-Frontend)
+* [Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/1.5-Deployment)
+
+[Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Documentation)
+
+[Project](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Project)
+
+[Releases](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Releases) ([next](https://github.com/OKFNat/offenewahlen-api/wiki/4.1-v0.2))
