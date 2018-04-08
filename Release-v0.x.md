@@ -21,6 +21,8 @@ Decide, if Feature should be in the first release 1.0 or forward it to 2.0 (impl
 * documentation should be available online (in one page for easy search of the whole documentatoin) and in the downloadable distribution.
 * do research about proper documentation method
 * docs badge (passing)
+* research about documentation options
+* define documentation workflow and conventions.
 
 ### SEO
 
