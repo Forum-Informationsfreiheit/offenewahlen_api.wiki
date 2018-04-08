@@ -11,6 +11,7 @@ Proximate release date: 2018
 ### New Features
 
 * devlop JSON API
+  * define URL structure
   * http://www.django-rest-framework.org/
   * https://djangopackages.org/packages/p/django-rest-pandas/
   * Tests
