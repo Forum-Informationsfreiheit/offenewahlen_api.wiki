@@ -14,7 +14,7 @@ Proximate release date: 2018
 * QUESTION: Change project name to english?
 * define [testing workflow](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Application#testing)
 * write ANNOUNCEMENT-v0.2.md
-* define url structure of api wikis and link to proper pages from the repos.
+* define url structure of wikis and link from the repos to the proper pages.
 
 ## Release
 
