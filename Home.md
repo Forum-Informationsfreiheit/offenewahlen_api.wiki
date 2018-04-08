@@ -40,6 +40,7 @@ Das zentrale Ziel der API ist, die historischen und offenen Daten von Wahlen all
   * [1.5 Deployment](https://github.com/OKFNat/offenewahlen-api/wiki/1.5-Deployment)
 * [2. Documentation](https://github.com/OKFNat/offenewahlen-api/wiki/2.-Documentation)
 * [3. Project](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Project)
+* [4. Releases](https://github.com/OKFNat/offenewahlen-api/wiki/4.-Releases)
 
 **Projects**
 
@@ -47,10 +48,10 @@ Das zentrale Ziel der API ist, die historischen und offenen Daten von Wahlen all
 * [Frontend](https://github.com/OKFNat/offenewahlen-api/projects/11)
 * [Deployment](https://github.com/OKFNat/offenewahlen-api/projects/4)
 * [Documentation](https://github.com/OKFNat/offenewahlen-api/projects/10)
+* [Project](https://github.com/OKFNat/offenewahlen-api/projects/3)
 * [Translation](https://github.com/OKFNat/offenewahlen-api/projects/7)
-* [Release Management](https://github.com/OKFNat/offenewahlen-api/projects/8)
-* [Issue Management](https://github.com/OKFNat/offenewahlen-api/projects/9)
-* [Project Management](https://github.com/OKFNat/offenewahlen-api/projects/3)
+* [Releases](https://github.com/OKFNat/offenewahlen-api/projects/8)
+* [Issues](https://github.com/OKFNat/offenewahlen-api/projects/9)
 
 **Milestones**
 
