@@ -9,12 +9,11 @@ Proximate release date: 2018
 * setup social norms
   * create and communicate code of conduct
   * communicate code review
-* secure domains: Twitter, Instagram, Facebook, Domain Name, Youtube, IRC,
-* update [communications](https://github.com/OKFNat/offenewahlen-api/wiki/3.-Project#communication)
-* QUESTION: Change project name to english?
 * define [testing workflow](https://github.com/OKFNat/offenewahlen-api/wiki/1.-Application#testing)
 * write ANNOUNCEMENT-v0.2.md
 * define url structure of wikis and link from the repos to the proper pages.
+* [project]()
+* [website](https://github.com/OKFNat/offenewahlen-website/milestone/1)
 
 ## Release
 
