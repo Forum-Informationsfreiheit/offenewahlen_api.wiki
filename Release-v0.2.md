@@ -60,6 +60,8 @@ Proximate release date: 2018
 * add FAQ: FAQ.md?
 * add [Imposter Syndrom Disclaimer](https://github.com/adriennefriend/imposter-syndrome-disclaimer)
 * create list with municipal id's, which are not municipalities [#175](Liste mit Gemeindekennzahlen die keine Gemeinden sind sammeln)
+* add documentation with sphinx
+* update testing pipeline: travis, coverage, coveralls.io
 
 ### Improvements
 
