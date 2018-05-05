@@ -22,6 +22,7 @@ Proximate release date: 2018
 * look at [coverage](http://coverage.readthedocs.io/en/latest/install.html) 
 * [Video: Testing Django with Travis CI](https://www.youtube.com/watch?v=uFRJsbV8W_4)
 * [Weitere Test-Umgebungen](https://docs.djangoproject.com/en/2.0/topics/testing/advanced/#other-testing-frameworks)
+* add sphinx documentation build badge: http://flask-forecaster.readthedocs.io/en/latest/?badge=latest
 
 **Research**
 
